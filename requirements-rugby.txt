@@ -1,0 +1,5 @@
+# Dependencies for the standalone rugby predictor and web app.
+numpy>=1.23,<3
+scikit-learn>=1.2,<2
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Rugby Predictor</title>
+  <style>
+    :root { color-scheme: dark; --bg: #08111f; --panel: rgba(17, 31, 52, .88); --line: #263b5d; --text: #edf4ff; --muted: #9fb0c8; --accent: #56e0b0; --accent2: #69a8ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: var(--text); font: 16px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; background: radial-gradient(circle at 12% 0%, #18345a 0, transparent 38%), radial-gradient(circle at 100% 20%, #153c43 0, transparent 36%), var(--bg); }
+    .wrap { width: min(1040px, calc(100% - 32px)); margin: 0 auto; padding: 56px 0 72px; }
+    .eyebrow { color: var(--accent); font-weight: 800; letter-spacing: .13em; text-transform: uppercase; font-size: .76rem; }
+    h1 { max-width: 700px; margin: 12px 0; font-size: clamp(2.4rem, 6vw, 5rem); line-height: .98; letter-spacing: -.05em; }
+    .lede { color: var(--muted); max-width: 650px; font-size: 1.08rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 22px; margin-top: 36px; }
+    .card { border: 1px solid var(--line); border-radius: 24px; background: var(--panel); box-shadow: 0 24px 70px rgba(0,0,0,.24); padding: 26px; backdrop-filter: blur(16px); }
+    .card h2 { margin: 0 0 20px; font-size: 1.2rem; }
+    label { display: block; color: var(--muted); font-size: .86rem; font-weight: 700; margin: 16px 0 7px; }
+    input { width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px; color: var(--text); background: #0c1a2d; font: inherit; outline: none; }
+    input:focus { border-color: var(--accent2); box-shadow: 0 0 0 3px rgba(105,168,255,.16); }
+    .check { display: flex; gap: 10px; align-items: center; margin: 18px 0; color: var(--muted); font-size: .92rem; }
+    .check input { width: auto; accent-color: var(--accent); }
+    button { width: 100%; border: 0; border-radius: 12px; padding: 14px 18px; cursor: pointer; color: #06131b; background: linear-gradient(100deg, var(--accent), #a0f4d7); font-weight: 850; font-size: 1rem; }
+    button:disabled { cursor: wait; opacity: .6; }
+    .empty { min-height: 340px; display: grid; place-items: center; color: var(--muted); text-align: center; }
+    .hidden { display: none; }
+    .result-title { display: flex; justify-content: space-between; gap: 16px; align-items: start; }
+    .result-title h2 { margin-bottom: 4px; }
+    .confidence { color: var(--accent); font-size: 1.8rem; font-weight: 850; white-space: nowrap; }
+    .prediction { color: var(--muted); margin: 0 0 20px; }
+    .bars { display: grid; gap: 12px; }
+    .bar-row { display: grid; grid-template-columns: 64px 1fr 56px; gap: 10px; align-items: center; font-size: .9rem; }
+    .track { height: 10px; background: #1c2d47; border-radius: 99px; overflow: hidden; }
+    .fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent2), var(--accent)); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 24px; }
+    .stat { border: 1px solid var(--line); border-radius: 14px; padding: 13px; background: rgba(9, 20, 36, .65); }
+    .stat span { display: block; color: var(--muted); font-size: .76rem; }
+    .stat strong { display: block; margin-top: 3px; font-size: 1.15rem; }
+    .note, .error { margin-top: 18px; border-radius: 12px; padding: 12px 14px; font-size: .88rem; }
+    .note { color: #c6d4e8; background: rgba(50, 82, 124, .25); }
+    .error { color: #ffd0d0; background: rgba(160, 46, 58, .28); }
+    footer { color: var(--muted); margin-top: 24px; font-size: .84rem; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .empty { min-height: 160px; } .wrap { padding-top: 34px; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">Free college rugby forecasting</div>
+    <h1>See the matchup before kickoff.</h1>
+    <p class="lede">Choose two college teams to get a transparent result forecast, probability split, and expected score. Predictions come from the RugbyHawk college model.</p>
+    <div class="grid">
+      <section class="card">
+        <h2>Build a matchup</h2>
+        <form id="form">
+          <label for="home">Home team</label>
+          <input id="home" name="home" list="teams" placeholder="e.g. Brown" autocomplete="off" required>
+          <label for="away">Away team</label>
+          <input id="away" name="away" list="teams" placeholder="e.g. Dartmouth" autocomplete="off" required>
+          <datalist id="teams"></datalist>
+          <label for="date">Match date</label>
+          <input id="date" name="date" type="date">
+          <label class="check"><input id="neutral" type="checkbox"> Neutral site</label>
+          <button id="submit" type="submit">Run prediction</button>
+        </form>
+        <footer>Model scores are estimates, not guarantees or betting advice.</footer>
+      </section>
+      <section class="card" aria-live="polite">
+        <div id="empty" class="empty"><div><div style="font-size:2rem;margin-bottom:8px">🏉</div><div>Your prediction will appear here.</div></div></div>
+        <div id="loading" class="empty hidden">Calculating a forecast…</div>
+        <div id="result" class="hidden">
+          <div class="result-title"><div><h2 id="headline"></h2><p id="subhead" class="prediction"></p></div><div id="confidence" class="confidence"></div></div>
+          <div id="bars" class="bars"></div>
+          <div class="stats">
+            <div class="stat"><span>Expected home</span><strong id="home-points">—</strong></div>
+            <div class="stat"><span>Expected away</span><strong id="away-points">—</strong></div>
+            <div class="stat"><span>Expected margin</span><strong id="margin">—</strong></div>
+          </div>
+          <div id="warnings" class="note hidden"></div>
+        </div>
+        <div id="error" class="error hidden"></div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const labels = { home: 'Home win', away: 'Away win', draw: 'Draw' };
+    async function loadTeams() {
+      try {
+        const response = await fetch('/api/teams');
+        const data = await response.json();
+        $('teams').innerHTML = data.teams.map(team => `<option value="${team.replaceAll('&', '&amp;').replaceAll('"', '&quot;')}"></option>`).join('');
+      } catch (_) { /* Free text input still works if the team list is unavailable. */ }
+    }
+    function show(id) { $(id).classList.remove('hidden'); }
+    function hide(id) { $(id).classList.add('hidden'); }
+    $('form').addEventListener('submit', async (event) => {
+      event.preventDefault(); hide('empty'); hide('result'); hide('error'); show('loading'); $('submit').disabled = true;
+      const payload = { home_team: $('home').value, away_team: $('away').value, match_date: $('date').value || null, neutral: $('neutral').checked };
+      try {
+        const response = await fetch('/api/predict', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload) });
+        const data = await response.json(); if (!response.ok) throw new Error(data.detail || 'Prediction failed.');
+        $('headline').textContent = `${data.home_team} projected to win`;
+        $('subhead').textContent = `${data.home_team} vs ${data.away_team} · ${data.neutral ? 'neutral site' : 'home advantage included'}`;
+        $('confidence').textContent = `${(data.confidence * 100).toFixed(1)}%`;
+        $('bars').innerHTML = Object.entries(data.probabilities).map(([key, value]) => `<div class="bar-row"><span>${labels[key]}</span><div class="track"><div class="fill" style="width:${value * 100}%"></div></div><strong>${(value * 100).toFixed(1)}%</strong></div>`).join('');
+        $('home-points').textContent = data.expected_home_points;
+        $('away-points').textContent = data.expected_away_points;
+        $('margin').textContent = `${data.expected_margin_home_minus_away > 0 ? '+' : ''}${data.expected_margin_home_minus_away}`;
+        if (data.warnings.length) { $('warnings').textContent = data.warnings.join(' '); show('warnings'); } else { hide('warnings'); }
+        hide('loading'); show('result');
+      } catch (error) { hide('loading'); $('error').textContent = error.message; show('error'); }
+      finally { $('submit').disabled = false; }
+    });
+    loadTeams();
+  </script>
+</body>
+</html>

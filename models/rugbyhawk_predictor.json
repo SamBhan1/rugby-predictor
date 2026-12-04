@@ -1,0 +1,5529 @@
+{
+  "bundle": {
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "classifier_coef": [
+      [
+        -0.2789601383064366,
+        0.02920223010755273,
+        0.06278968264133301,
+        0.14415583307179958,
+        -0.053471345189413405,
+        -0.5064958317003749,
+        -0.17325165549161997,
+        0.2956435639847906
+      ],
+      [
+        -0.1745228886642955,
+        0.05086729026687168,
+        -0.1123706051650394,
+        -0.04498850228441821,
+        -0.03757057866886071,
+        -0.06552638981171063,
+        0.25159903232843295,
+        -0.3056059928637834
+      ],
+      [
+        0.4534830269707306,
+        -0.08006952037442151,
+        0.04958092252370313,
+        -0.09916733078737963,
+        0.09104192385827221,
+        0.5720222215120888,
+        -0.07834737683681228,
+        0.009962428878988436
+      ]
+    ],
+    "classifier_intercept": [
+      0.9205364013933685,
+      -2.5893281062308913,
+      1.668791704837517
+    ],
+    "feature_mean": [
+      55.89151927579714,
+      0.5491383325570564,
+      7.788076385654401,
+      0.09538418294275466,
+      6.582145629560633,
+      3.6683124103357607,
+      2.956214889649205,
+      -22.729855612482535
+    ],
+    "feature_scale": [
+      147.43801336730866,
+      0.49757956577166496,
+      47.903025463034126,
+      0.4768091692793701,
+      40.35160181958729,
+      21.346817135742402,
+      21.327405194280608,
+      159.21549246134558
+    ],
+    "margin_coef": [
+      7.363846417989818,
+      0.7422276280206717,
+      -1.700132738314255,
+      -1.6219122096437366,
+      -5.574955522990131,
+      20.94298775662032,
+      5.443938799567391,
+      -2.397981492153161
+    ],
+    "margin_intercept": 7.692594317652539,
+    "total_coef": [
+      1.3476676548047053,
+      10.402815724299222,
+      -0.10780495658448311,
+      0.4400387875650699,
+      -1.2746003200309177,
+      0.8091707589702608,
+      1.0627619496324903,
+      0.4150296256512015
+    ],
+    "total_intercept": 48.397764322310216
+  },
+  "data_quality": {
+    "duplicate_rows": 0,
+    "nonstandard_scores": [],
+    "skipped_invalid_scores": 0,
+    "skipped_missing_fields": 0,
+    "skipped_non_final": 0,
+    "total_rows": 2147,
+    "usable_matches": 2147
+  },
+  "elo_k": 20.0,
+  "format": "agentshield.rugby-predictor.v1",
+  "home_advantage_elo": 50.0,
+  "metrics": {
+    "chronological_split": {
+      "holdout_rows": 430,
+      "train_rows": 1717
+    },
+    "holdout": {
+      "accuracy": 0.8279,
+      "log_loss": 0.4177,
+      "margin_mae": 17.8308,
+      "rows": 430,
+      "total_points_mae": 13.2114,
+      "within_7_margin_rate": 0.2302
+    },
+    "training": {
+      "accuracy": 0.7899,
+      "log_loss": 0.4896,
+      "margin_mae": 18.6241,
+      "rows": 2147,
+      "total_points_mae": 14.2449,
+      "within_7_margin_rate": 0.2594
+    }
+  },
+  "source_csv": "project-docs/rugbyhawk-training.csv",
+  "team_states": {
+    "AIC": {
+      "elo": 1422.9064579430906,
+      "games": 28,
+      "last_date": "2026-10-31",
+      "margins": [
+        -10.0,
+        -5.0,
+        -1.0,
+        -52.0,
+        -52.0
+      ],
+      "points_against": 831,
+      "points_for": 338,
+      "recent_against": [
+        17.0,
+        19.0,
+        15.0,
+        59.0,
+        55.0
+      ],
+      "recent_for": [
+        7.0,
+        14.0,
+        14.0,
+        7.0,
+        3.0
+      ],
+      "wins": 3
+    },
+    "Adrian": {
+      "elo": 1442.3818541903831,
+      "games": 19,
+      "last_date": "2025-04-25",
+      "margins": [
+        -58.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        2.0
+      ],
+      "points_against": 500,
+      "points_for": 183,
+      "recent_against": [
+        69.0,
+        1.0,
+        1.0,
+        1.0,
+        5.0
+      ],
+      "recent_for": [
+        11.0,
+        0.0,
+        0.0,
+        0.0,
+        7.0
+      ],
+      "wins": 3
+    },
+    "Air Force": {
+      "elo": 1415.1185890090499,
+      "games": 32,
+      "last_date": "2026-10-10",
+      "margins": [
+        -35.0,
+        -46.0,
+        -78.0,
+        -40.0,
+        -60.0
+      ],
+      "points_against": 1366,
+      "points_for": 407,
+      "recent_against": [
+        42.0,
+        51.0,
+        78.0,
+        57.0,
+        63.0
+      ],
+      "recent_for": [
+        7.0,
+        5.0,
+        0.0,
+        17.0,
+        3.0
+      ],
+      "wins": 5
+    },
+    "Alabama": {
+      "elo": 1449.8231878275892,
+      "games": 13,
+      "last_date": "2026-10-16",
+      "margins": [
+        -7.0,
+        14.0,
+        -19.0,
+        -23.0,
+        -110.0
+      ],
+      "points_against": 505,
+      "points_for": 151,
+      "recent_against": [
+        12.0,
+        5.0,
+        26.0,
+        33.0,
+        110.0
+      ],
+      "recent_for": [
+        5.0,
+        19.0,
+        7.0,
+        10.0,
+        0.0
+      ],
+      "wins": 2
+    },
+    "Albany": {
+      "elo": 1484.7680842830664,
+      "games": 2,
+      "last_date": "2024-03-23",
+      "margins": [
+        -43.0,
+        -38.0
+      ],
+      "points_against": 81,
+      "points_for": 0,
+      "recent_against": [
+        43.0,
+        38.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "American River": {
+      "elo": 1475.6125033740568,
+      "games": 4,
+      "last_date": "2026-05-10",
+      "margins": [
+        -32.0,
+        -46.0,
+        -10.0,
+        -31.0
+      ],
+      "points_against": 166,
+      "points_for": 47,
+      "recent_against": [
+        35.0,
+        68.0,
+        27.0,
+        36.0
+      ],
+      "recent_for": [
+        3.0,
+        22.0,
+        17.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Appalachian State": {
+      "elo": 1435.5922233342583,
+      "games": 9,
+      "last_date": "2026-03-21",
+      "margins": [
+        -16.0,
+        -33.0,
+        -69.0,
+        -60.0,
+        -24.0
+      ],
+      "points_against": 333,
+      "points_for": 64,
+      "recent_against": [
+        21.0,
+        33.0,
+        81.0,
+        60.0,
+        36.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        12.0,
+        0.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Aquinas": {
+      "elo": 1439.7228998895685,
+      "games": 12,
+      "last_date": "2026-09-19",
+      "margins": [
+        -8.0,
+        -8.0,
+        -49.0,
+        -21.0,
+        -11.0
+      ],
+      "points_against": 254,
+      "points_for": 101,
+      "recent_against": [
+        15.0,
+        15.0,
+        61.0,
+        21.0,
+        18.0
+      ],
+      "recent_for": [
+        7.0,
+        7.0,
+        12.0,
+        0.0,
+        7.0
+      ],
+      "wins": 1
+    },
+    "Arizona": {
+      "elo": 1620.8588671023886,
+      "games": 90,
+      "last_date": "2026-11-07",
+      "margins": [
+        6.0,
+        -29.0,
+        45.0,
+        34.0,
+        -6.0
+      ],
+      "points_against": 2075,
+      "points_for": 2856,
+      "recent_against": [
+        35.0,
+        48.0,
+        7.0,
+        17.0,
+        33.0
+      ],
+      "recent_for": [
+        41.0,
+        19.0,
+        52.0,
+        51.0,
+        27.0
+      ],
+      "wins": 50
+    },
+    "Arizona State": {
+      "elo": 1439.1860959221187,
+      "games": 10,
+      "last_date": "2026-05-03",
+      "margins": [
+        -27.0,
+        -53.0,
+        -44.0,
+        -31.0,
+        -6.0
+      ],
+      "points_against": 447,
+      "points_for": 140,
+      "recent_against": [
+        39.0,
+        53.0,
+        58.0,
+        43.0,
+        23.0
+      ],
+      "recent_for": [
+        12.0,
+        0.0,
+        14.0,
+        12.0,
+        17.0
+      ],
+      "wins": 0
+    },
+    "Arkansas": {
+      "elo": 1468.7491604765803,
+      "games": 5,
+      "last_date": "2024-09-27",
+      "margins": [
+        -41.0,
+        0.0,
+        -66.0,
+        -38.0,
+        -50.0
+      ],
+      "points_against": 230,
+      "points_for": 35,
+      "recent_against": [
+        51.0,
+        17.0,
+        69.0,
+        38.0,
+        55.0
+      ],
+      "recent_for": [
+        10.0,
+        17.0,
+        3.0,
+        0.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Arkansas State": {
+      "elo": 1642.7211421913937,
+      "games": 57,
+      "last_date": "2026-11-06",
+      "margins": [
+        38.0,
+        29.0,
+        24.0,
+        2.0,
+        5.0
+      ],
+      "points_against": 1236,
+      "points_for": 1883,
+      "recent_against": [
+        10.0,
+        12.0,
+        12.0,
+        42.0,
+        30.0
+      ],
+      "recent_for": [
+        48.0,
+        41.0,
+        36.0,
+        44.0,
+        35.0
+      ],
+      "wins": 33
+    },
+    "Army": {
+      "elo": 1699.8448599638587,
+      "games": 87,
+      "last_date": "2026-10-31",
+      "margins": [
+        -12.0,
+        35.0,
+        58.0,
+        32.0,
+        38.0
+      ],
+      "points_against": 1609,
+      "points_for": 2662,
+      "recent_against": [
+        26.0,
+        8.0,
+        8.0,
+        17.0,
+        26.0
+      ],
+      "recent_for": [
+        14.0,
+        43.0,
+        66.0,
+        49.0,
+        64.0
+      ],
+      "wins": 60
+    },
+    "Auburn": {
+      "elo": 1482.4494042624751,
+      "games": 2,
+      "last_date": "2025-04-12",
+      "margins": [
+        -19.0,
+        -35.0
+      ],
+      "points_against": 59,
+      "points_for": 5,
+      "recent_against": [
+        19.0,
+        40.0
+      ],
+      "recent_for": [
+        0.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "BYU": {
+      "elo": 1647.78380903246,
+      "games": 74,
+      "last_date": "2026-10-31",
+      "margins": [
+        -84.0,
+        40.0,
+        43.0,
+        51.0,
+        50.0
+      ],
+      "points_against": 1625,
+      "points_for": 3668,
+      "recent_against": [
+        96.0,
+        17.0,
+        7.0,
+        10.0,
+        14.0
+      ],
+      "recent_for": [
+        12.0,
+        57.0,
+        50.0,
+        61.0,
+        64.0
+      ],
+      "wins": 50
+    },
+    "Babson": {
+      "elo": 1523.1403626482,
+      "games": 10,
+      "last_date": "2026-04-25",
+      "margins": [
+        -21.0,
+        -31.0,
+        -2.0,
+        -4.0,
+        -5.0
+      ],
+      "points_against": 157,
+      "points_for": 151,
+      "recent_against": [
+        26.0,
+        31.0,
+        14.0,
+        19.0,
+        19.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        12.0,
+        15.0,
+        14.0
+      ],
+      "wins": 5
+    },
+    "Baylor": {
+      "elo": 1437.9267441039788,
+      "games": 8,
+      "last_date": "2025-09-06",
+      "margins": [
+        -63.0,
+        -55.0,
+        -36.0,
+        -1.0,
+        -79.0
+      ],
+      "points_against": 343,
+      "points_for": 83,
+      "recent_against": [
+        68.0,
+        55.0,
+        60.0,
+        1.0,
+        85.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        24.0,
+        0.0,
+        6.0
+      ],
+      "wins": 0
+    },
+    "Belmont Abbey": {
+      "elo": 1668.2683403161868,
+      "games": 135,
+      "last_date": "2026-10-24",
+      "margins": [
+        -1.0,
+        19.0,
+        -14.0,
+        5.0,
+        -35.0
+      ],
+      "points_against": 1794,
+      "points_for": 3194,
+      "recent_against": [
+        14.0,
+        26.0,
+        26.0,
+        14.0,
+        52.0
+      ],
+      "recent_for": [
+        13.0,
+        45.0,
+        12.0,
+        19.0,
+        17.0
+      ],
+      "wins": 94
+    },
+    "Benedictine": {
+      "elo": 1490.882103460334,
+      "games": 1,
+      "last_date": "2026-03-21",
+      "margins": [
+        -12.0
+      ],
+      "points_against": 31,
+      "points_for": 19,
+      "recent_against": [
+        31.0
+      ],
+      "recent_for": [
+        19.0
+      ],
+      "wins": 0
+    },
+    "Binghamton": {
+      "elo": 1492.781810331794,
+      "games": 1,
+      "last_date": "2022-12-03",
+      "margins": [
+        -4.0
+      ],
+      "points_against": 21,
+      "points_for": 17,
+      "recent_against": [
+        21.0
+      ],
+      "recent_for": [
+        17.0
+      ],
+      "wins": 0
+    },
+    "Boise State": {
+      "elo": 1507.961688915518,
+      "games": 4,
+      "last_date": "2025-04-12",
+      "margins": [
+        17.0,
+        -1.0,
+        -55.0,
+        55.0
+      ],
+      "points_against": 96,
+      "points_for": 112,
+      "recent_against": [
+        26.0,
+        1.0,
+        55.0,
+        14.0
+      ],
+      "recent_for": [
+        43.0,
+        0.0,
+        0.0,
+        69.0
+      ],
+      "wins": 2
+    },
+    "Boston College": {
+      "elo": 1484.5123134206842,
+      "games": 3,
+      "last_date": "2025-11-22",
+      "margins": [
+        -24.0,
+        -57.0,
+        -9.0
+      ],
+      "points_against": 110,
+      "points_for": 20,
+      "recent_against": [
+        24.0,
+        64.0,
+        22.0
+      ],
+      "recent_for": [
+        0.0,
+        7.0,
+        13.0
+      ],
+      "wins": 0
+    },
+    "Bowling Green": {
+      "elo": 1514.1658085392978,
+      "games": 21,
+      "last_date": "2026-10-17",
+      "margins": [
+        5.0,
+        -6.0,
+        -23.0,
+        -11.0,
+        19.0
+      ],
+      "points_against": 564,
+      "points_for": 390,
+      "recent_against": [
+        21.0,
+        21.0,
+        33.0,
+        26.0,
+        24.0
+      ],
+      "recent_for": [
+        26.0,
+        15.0,
+        10.0,
+        15.0,
+        43.0
+      ],
+      "wins": 7
+    },
+    "Brown": {
+      "elo": 1787.474061057097,
+      "games": 136,
+      "last_date": "2026-11-07",
+      "margins": [
+        15.0,
+        134.0,
+        90.0,
+        52.0,
+        45.0
+      ],
+      "points_against": 1211,
+      "points_for": 4771,
+      "recent_against": [
+        17.0,
+        0.0,
+        0.0,
+        3.0,
+        7.0
+      ],
+      "recent_for": [
+        32.0,
+        134.0,
+        90.0,
+        55.0,
+        52.0
+      ],
+      "wins": 115
+    },
+    "Bryant": {
+      "elo": 1485.0264162614094,
+      "games": 2,
+      "last_date": "2023-03-18",
+      "margins": [
+        -95.0,
+        -19.0
+      ],
+      "points_against": 121,
+      "points_for": 7,
+      "recent_against": [
+        95.0,
+        26.0
+      ],
+      "recent_for": [
+        0.0,
+        7.0
+      ],
+      "wins": 0
+    },
+    "Buffalo": {
+      "elo": 1478.8553820313841,
+      "games": 3,
+      "last_date": "2025-03-01",
+      "margins": [
+        -16.0,
+        -30.0,
+        -23.0
+      ],
+      "points_against": 101,
+      "points_for": 32,
+      "recent_against": [
+        33.0,
+        35.0,
+        33.0
+      ],
+      "recent_for": [
+        17.0,
+        5.0,
+        10.0
+      ],
+      "wins": 0
+    },
+    "Cal Poly": {
+      "elo": 1453.4869544397343,
+      "games": 24,
+      "last_date": "2026-10-10",
+      "margins": [
+        -45.0,
+        31.0,
+        -17.0,
+        -12.0,
+        -17.0
+      ],
+      "points_against": 1070,
+      "points_for": 456,
+      "recent_against": [
+        57.0,
+        35.0,
+        36.0,
+        31.0,
+        24.0
+      ],
+      "recent_for": [
+        12.0,
+        66.0,
+        19.0,
+        19.0,
+        7.0
+      ],
+      "wins": 4
+    },
+    "California": {
+      "elo": 1926.6095237842555,
+      "games": 115,
+      "last_date": "2026-10-18",
+      "margins": [
+        19.0,
+        52.0,
+        41.0,
+        14.0,
+        14.0
+      ],
+      "points_against": 1523,
+      "points_for": 5604,
+      "recent_against": [
+        12.0,
+        0.0,
+        0.0,
+        15.0,
+        17.0
+      ],
+      "recent_for": [
+        31.0,
+        52.0,
+        41.0,
+        29.0,
+        31.0
+      ],
+      "wins": 105
+    },
+    "Canisius": {
+      "elo": 1490.11551523685,
+      "games": 1,
+      "last_date": "2022-04-02",
+      "margins": [
+        -50.0
+      ],
+      "points_against": 50,
+      "points_for": 0,
+      "recent_against": [
+        50.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Central Florida": {
+      "elo": 1481.440065511651,
+      "games": 2,
+      "last_date": "2026-01-24",
+      "margins": [
+        -29.0,
+        -47.0
+      ],
+      "points_against": 81,
+      "points_for": 5,
+      "recent_against": [
+        29.0,
+        52.0
+      ],
+      "recent_for": [
+        0.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Central Missouri": {
+      "elo": 1498.3892476823337,
+      "games": 2,
+      "last_date": "2023-03-25",
+      "margins": [
+        -85.0,
+        41.0
+      ],
+      "points_against": 85,
+      "points_for": 41,
+      "recent_against": [
+        85.0,
+        0.0
+      ],
+      "recent_for": [
+        0.0,
+        41.0
+      ],
+      "wins": 1
+    },
+    "Central Washington": {
+      "elo": 1549.342154914079,
+      "games": 32,
+      "last_date": "2026-02-21",
+      "margins": [
+        2.0,
+        27.0,
+        -5.0,
+        -35.0,
+        -26.0
+      ],
+      "points_against": 804,
+      "points_for": 838,
+      "recent_against": [
+        29.0,
+        26.0,
+        53.0,
+        49.0,
+        38.0
+      ],
+      "recent_for": [
+        31.0,
+        53.0,
+        48.0,
+        14.0,
+        12.0
+      ],
+      "wins": 15
+    },
+    "Christendom": {
+      "elo": 1496.2998393765026,
+      "games": 1,
+      "last_date": "2025-03-01",
+      "margins": [
+        -27.0
+      ],
+      "points_against": 27,
+      "points_for": 0,
+      "recent_against": [
+        27.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Cincinnati": {
+      "elo": 1433.2203121961454,
+      "games": 11,
+      "last_date": "2026-09-26",
+      "margins": [
+        -21.0,
+        -55.0,
+        -19.0,
+        -14.0,
+        -75.0
+      ],
+      "points_against": 465,
+      "points_for": 96,
+      "recent_against": [
+        50.0,
+        58.0,
+        38.0,
+        19.0,
+        75.0
+      ],
+      "recent_for": [
+        29.0,
+        3.0,
+        19.0,
+        5.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Citadel": {
+      "elo": 1460.8862787368332,
+      "games": 8,
+      "last_date": "2023-10-21",
+      "margins": [
+        -15.0,
+        -12.0,
+        -1.0,
+        -46.0,
+        -1.0
+      ],
+      "points_against": 245,
+      "points_for": 62,
+      "recent_against": [
+        27.0,
+        19.0,
+        1.0,
+        51.0,
+        1.0
+      ],
+      "recent_for": [
+        12.0,
+        7.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "Claremont": {
+      "elo": 1471.6844848657875,
+      "games": 8,
+      "last_date": "2025-10-25",
+      "margins": [
+        -33.0,
+        -1.0,
+        -9.0,
+        5.0,
+        -12.0
+      ],
+      "points_against": 186,
+      "points_for": 69,
+      "recent_against": [
+        42.0,
+        1.0,
+        21.0,
+        10.0,
+        19.0
+      ],
+      "recent_for": [
+        9.0,
+        0.0,
+        12.0,
+        15.0,
+        7.0
+      ],
+      "wins": 1
+    },
+    "Clemson": {
+      "elo": 1492.2369088013518,
+      "games": 30,
+      "last_date": "2026-10-03",
+      "margins": [
+        -24.0,
+        -7.0,
+        10.0,
+        -36.0,
+        -21.0
+      ],
+      "points_against": 692,
+      "points_for": 382,
+      "recent_against": [
+        24.0,
+        14.0,
+        0.0,
+        36.0,
+        38.0
+      ],
+      "recent_for": [
+        0.0,
+        7.0,
+        10.0,
+        0.0,
+        17.0
+      ],
+      "wins": 10
+    },
+    "Coastal Carolina": {
+      "elo": 1480.9243769838079,
+      "games": 3,
+      "last_date": "2026-04-04",
+      "margins": [
+        -35.0,
+        -19.0,
+        -16.0
+      ],
+      "points_against": 85,
+      "points_for": 15,
+      "recent_against": [
+        35.0,
+        24.0,
+        26.0
+      ],
+      "recent_for": [
+        0.0,
+        5.0,
+        10.0
+      ],
+      "wins": 0
+    },
+    "Colgate": {
+      "elo": 1485.7283306386912,
+      "games": 2,
+      "last_date": "2023-04-01",
+      "margins": [
+        -88.0,
+        -33.0
+      ],
+      "points_against": 121,
+      "points_for": 0,
+      "recent_against": [
+        88.0,
+        33.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Colorado": {
+      "elo": 1434.5327690613165,
+      "games": 9,
+      "last_date": "2026-10-10",
+      "margins": [
+        -82.0,
+        -2.0,
+        -42.0,
+        -45.0,
+        -43.0
+      ],
+      "points_against": 464,
+      "points_for": 91,
+      "recent_against": [
+        92.0,
+        17.0,
+        69.0,
+        45.0,
+        50.0
+      ],
+      "recent_for": [
+        10.0,
+        15.0,
+        27.0,
+        0.0,
+        7.0
+      ],
+      "wins": 0
+    },
+    "Colorado State": {
+      "elo": 1447.1430195873152,
+      "games": 9,
+      "last_date": "2026-04-11",
+      "margins": [
+        -38.0,
+        -69.0,
+        -64.0,
+        -36.0,
+        -59.0
+      ],
+      "points_against": 613,
+      "points_for": 76,
+      "recent_against": [
+        45.0,
+        76.0,
+        69.0,
+        47.0,
+        69.0
+      ],
+      "recent_for": [
+        7.0,
+        7.0,
+        5.0,
+        11.0,
+        10.0
+      ],
+      "wins": 0
+    },
+    "Columbia": {
+      "elo": 1466.4102418131074,
+      "games": 6,
+      "last_date": "2024-04-26",
+      "margins": [
+        -16.0,
+        -5.0,
+        -19.0,
+        -33.0,
+        -31.0
+      ],
+      "points_against": 129,
+      "points_for": 24,
+      "recent_against": [
+        28.0,
+        12.0,
+        24.0,
+        33.0,
+        31.0
+      ],
+      "recent_for": [
+        12.0,
+        7.0,
+        5.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Connecticut": {
+      "elo": 1478.997487955142,
+      "games": 3,
+      "last_date": "2024-03-23",
+      "margins": [
+        -24.0,
+        -45.0,
+        -14.0
+      ],
+      "points_against": 95,
+      "points_for": 12,
+      "recent_against": [
+        24.0,
+        45.0,
+        26.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Cornell": {
+      "elo": 1481.9189443421644,
+      "games": 3,
+      "last_date": "2023-04-22",
+      "margins": [
+        -40.0,
+        -29.0,
+        -36.0
+      ],
+      "points_against": 112,
+      "points_for": 7,
+      "recent_against": [
+        47.0,
+        29.0,
+        36.0
+      ],
+      "recent_for": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Curry": {
+      "elo": 1493.3013287339957,
+      "games": 1,
+      "last_date": "2025-04-05",
+      "margins": [
+        -39.0
+      ],
+      "points_against": 39,
+      "points_for": 0,
+      "recent_against": [
+        39.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Dartmouth": {
+      "elo": 1703.1701643214435,
+      "games": 111,
+      "last_date": "2026-11-07",
+      "margins": [
+        45.0,
+        40.0,
+        14.0,
+        24.0,
+        -45.0
+      ],
+      "points_against": 1662,
+      "points_for": 3077,
+      "recent_against": [
+        3.0,
+        22.0,
+        17.0,
+        26.0,
+        52.0
+      ],
+      "recent_for": [
+        48.0,
+        62.0,
+        31.0,
+        50.0,
+        7.0
+      ],
+      "wins": 79
+    },
+    "Davenport": {
+      "elo": 1606.7275129668244,
+      "games": 95,
+      "last_date": "2026-11-06",
+      "margins": [
+        11.0,
+        8.0,
+        27.0,
+        -19.0,
+        -5.0
+      ],
+      "points_against": 1993,
+      "points_for": 2424,
+      "recent_against": [
+        7.0,
+        25.0,
+        10.0,
+        36.0,
+        35.0
+      ],
+      "recent_for": [
+        18.0,
+        33.0,
+        37.0,
+        17.0,
+        30.0
+      ],
+      "wins": 55
+    },
+    "Dayton": {
+      "elo": 1451.587485960493,
+      "games": 8,
+      "last_date": "2025-09-06",
+      "margins": [
+        -62.0,
+        -41.0,
+        -21.0,
+        -57.0,
+        -1.0
+      ],
+      "points_against": 356,
+      "points_for": 37,
+      "recent_against": [
+        68.0,
+        41.0,
+        35.0,
+        64.0,
+        1.0
+      ],
+      "recent_for": [
+        6.0,
+        0.0,
+        14.0,
+        7.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Delaware": {
+      "elo": 1477.7286345059713,
+      "games": 4,
+      "last_date": "2026-04-24",
+      "margins": [
+        -22.0,
+        -117.0,
+        -16.0,
+        -47.0
+      ],
+      "points_against": 217,
+      "points_for": 15,
+      "recent_against": [
+        27.0,
+        117.0,
+        26.0,
+        47.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        10.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Drury": {
+      "elo": 1452.715332057508,
+      "games": 8,
+      "last_date": "2026-03-21",
+      "margins": [
+        10.0,
+        -14.0,
+        -35.0,
+        -5.0,
+        -26.0
+      ],
+      "points_against": 251,
+      "points_for": 80,
+      "recent_against": [
+        10.0,
+        19.0,
+        56.0,
+        17.0,
+        33.0
+      ],
+      "recent_for": [
+        20.0,
+        5.0,
+        21.0,
+        12.0,
+        7.0
+      ],
+      "wins": 1
+    },
+    "Duke": {
+      "elo": 1493.5397422240678,
+      "games": 7,
+      "last_date": "2025-02-22",
+      "margins": [
+        -47.0,
+        10.0,
+        -7.0,
+        11.0,
+        -40.0
+      ],
+      "points_against": 203,
+      "points_for": 69,
+      "recent_against": [
+        47.0,
+        0.0,
+        26.0,
+        17.0,
+        47.0
+      ],
+      "recent_for": [
+        0.0,
+        10.0,
+        19.0,
+        28.0,
+        7.0
+      ],
+      "wins": 2
+    },
+    "East Carolina": {
+      "elo": 1465.449429610028,
+      "games": 7,
+      "last_date": "2024-02-24",
+      "margins": [
+        -19.0,
+        -22.0,
+        -21.0,
+        -41.0,
+        -41.0
+      ],
+      "points_against": 189,
+      "points_for": 55,
+      "recent_against": [
+        33.0,
+        22.0,
+        26.0,
+        41.0,
+        41.0
+      ],
+      "recent_for": [
+        14.0,
+        0.0,
+        5.0,
+        0.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "Endicott": {
+      "elo": 1490.3189298602995,
+      "games": 2,
+      "last_date": "2025-04-05",
+      "margins": [
+        -41.0,
+        -54.0
+      ],
+      "points_against": 95,
+      "points_for": 0,
+      "recent_against": [
+        41.0,
+        54.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Fairfield": {
+      "elo": 1480.2285123009565,
+      "games": 21,
+      "last_date": "2026-10-03",
+      "margins": [
+        -24.0,
+        -16.0,
+        -19.0,
+        -17.0,
+        -11.0
+      ],
+      "points_against": 602,
+      "points_for": 282,
+      "recent_against": [
+        38.0,
+        21.0,
+        26.0,
+        50.0,
+        27.0
+      ],
+      "recent_for": [
+        14.0,
+        5.0,
+        7.0,
+        33.0,
+        16.0
+      ],
+      "wins": 6
+    },
+    "Florida": {
+      "elo": 1450.208855521671,
+      "games": 9,
+      "last_date": "2026-04-04",
+      "margins": [
+        -23.0,
+        -36.0,
+        -3.0,
+        -51.0,
+        -33.0
+      ],
+      "points_against": 276,
+      "points_for": 82,
+      "recent_against": [
+        30.0,
+        36.0,
+        17.0,
+        54.0,
+        38.0
+      ],
+      "recent_for": [
+        7.0,
+        0.0,
+        14.0,
+        3.0,
+        5.0
+      ],
+      "wins": 1
+    },
+    "Florida Atlantic": {
+      "elo": 1472.2946248319545,
+      "games": 3,
+      "last_date": "2026-03-21",
+      "margins": [
+        -7.0,
+        -78.0,
+        -56.0
+      ],
+      "points_against": 180,
+      "points_for": 39,
+      "recent_against": [
+        24.0,
+        97.0,
+        59.0
+      ],
+      "recent_for": [
+        17.0,
+        19.0,
+        3.0
+      ],
+      "wins": 0
+    },
+    "Florida State": {
+      "elo": 1481.681556929252,
+      "games": 2,
+      "last_date": "2026-04-11",
+      "margins": [
+        -26.0,
+        -5.0
+      ],
+      "points_against": 71,
+      "points_for": 40,
+      "recent_against": [
+        45.0,
+        26.0
+      ],
+      "recent_for": [
+        19.0,
+        21.0
+      ],
+      "wins": 0
+    },
+    "Fordham": {
+      "elo": 1457.4766023278216,
+      "games": 19,
+      "last_date": "2026-10-03",
+      "margins": [
+        -29.0,
+        2.0,
+        -11.0,
+        -80.0,
+        -40.0
+      ],
+      "points_against": 842,
+      "points_for": 197,
+      "recent_against": [
+        36.0,
+        15.0,
+        28.0,
+        85.0,
+        62.0
+      ],
+      "recent_for": [
+        7.0,
+        17.0,
+        17.0,
+        5.0,
+        22.0
+      ],
+      "wins": 3
+    },
+    "Fresno State": {
+      "elo": 1493.2814695264535,
+      "games": 6,
+      "last_date": "2025-02-01",
+      "margins": [
+        -7.0,
+        39.0,
+        37.0,
+        -2.0,
+        -109.0
+      ],
+      "points_against": 192,
+      "points_for": 134,
+      "recent_against": [
+        19.0,
+        7.0,
+        15.0,
+        14.0,
+        109.0
+      ],
+      "recent_for": [
+        12.0,
+        46.0,
+        52.0,
+        12.0,
+        0.0
+      ],
+      "wins": 2
+    },
+    "Frostburg State": {
+      "elo": 1493.1960311203898,
+      "games": 1,
+      "last_date": "2024-03-09",
+      "margins": [
+        -52.0
+      ],
+      "points_against": 52,
+      "points_for": 0,
+      "recent_against": [
+        52.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Georgetown": {
+      "elo": 1492.6440551332971,
+      "games": 1,
+      "last_date": "2023-02-25",
+      "margins": [
+        -11.0
+      ],
+      "points_against": 32,
+      "points_for": 21,
+      "recent_against": [
+        32.0
+      ],
+      "recent_for": [
+        21.0
+      ],
+      "wins": 0
+    },
+    "Georgia": {
+      "elo": 1422.2621331479918,
+      "games": 12,
+      "last_date": "2026-04-11",
+      "margins": [
+        -14.0,
+        -62.0,
+        -51.0,
+        -26.0,
+        -39.0
+      ],
+      "points_against": 444,
+      "points_for": 75,
+      "recent_against": [
+        19.0,
+        62.0,
+        51.0,
+        31.0,
+        39.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Grand Canyon": {
+      "elo": 1458.2794439285144,
+      "games": 30,
+      "last_date": "2026-09-26",
+      "margins": [
+        -3.0,
+        -62.0,
+        -6.0,
+        -10.0,
+        -7.0
+      ],
+      "points_against": 1332,
+      "points_for": 452,
+      "recent_against": [
+        29.0,
+        76.0,
+        41.0,
+        24.0,
+        21.0
+      ],
+      "recent_for": [
+        26.0,
+        14.0,
+        35.0,
+        14.0,
+        14.0
+      ],
+      "wins": 5
+    },
+    "Harvard": {
+      "elo": 1390.713310689249,
+      "games": 27,
+      "last_date": "2026-04-11",
+      "margins": [
+        -6.0,
+        -63.0,
+        -106.0,
+        -22.0,
+        -47.0
+      ],
+      "points_against": 1099,
+      "points_for": 210,
+      "recent_against": [
+        20.0,
+        63.0,
+        106.0,
+        29.0,
+        52.0
+      ],
+      "recent_for": [
+        14.0,
+        0.0,
+        0.0,
+        7.0,
+        5.0
+      ],
+      "wins": 2
+    },
+    "Holy Cross": {
+      "elo": 1495.7240862375315,
+      "games": 1,
+      "last_date": "2023-09-09",
+      "margins": [
+        -64.0
+      ],
+      "points_against": 64,
+      "points_for": 0,
+      "recent_against": [
+        64.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Houston": {
+      "elo": 1478.8407364646573,
+      "games": 3,
+      "last_date": "2026-03-28",
+      "margins": [
+        -52.0,
+        -41.0,
+        -55.0
+      ],
+      "points_against": 148,
+      "points_for": 0,
+      "recent_against": [
+        52.0,
+        41.0,
+        55.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "IUP": {
+      "elo": 1500.7492189123004,
+      "games": 3,
+      "last_date": "2025-03-01",
+      "margins": [
+        -7.0,
+        -12.0,
+        7.0
+      ],
+      "points_against": 51,
+      "points_for": 39,
+      "recent_against": [
+        17.0,
+        17.0,
+        17.0
+      ],
+      "recent_for": [
+        10.0,
+        5.0,
+        24.0
+      ],
+      "wins": 1
+    },
+    "IUPUI": {
+      "elo": 1444.2202813810748,
+      "games": 8,
+      "last_date": "2026-03-07",
+      "margins": [
+        -33.0,
+        -31.0,
+        -28.0,
+        -28.0,
+        -29.0
+      ],
+      "points_against": 297,
+      "points_for": 70,
+      "recent_against": [
+        40.0,
+        36.0,
+        35.0,
+        28.0,
+        29.0
+      ],
+      "recent_for": [
+        7.0,
+        5.0,
+        7.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Illinois": {
+      "elo": 1465.5821447395758,
+      "games": 5,
+      "last_date": "2025-03-29",
+      "margins": [
+        -12.0,
+        -30.0,
+        -9.0,
+        -7.0,
+        -14.0
+      ],
+      "points_against": 124,
+      "points_for": 52,
+      "recent_against": [
+        22.0,
+        35.0,
+        14.0,
+        34.0,
+        19.0
+      ],
+      "recent_for": [
+        10.0,
+        5.0,
+        5.0,
+        27.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Indiana": {
+      "elo": 1541.9041110472547,
+      "games": 38,
+      "last_date": "2026-10-10",
+      "margins": [
+        -12.0,
+        19.0,
+        -9.0,
+        -31.0,
+        -19.0
+      ],
+      "points_against": 831,
+      "points_for": 693,
+      "recent_against": [
+        19.0,
+        7.0,
+        28.0,
+        31.0,
+        33.0
+      ],
+      "recent_for": [
+        7.0,
+        26.0,
+        19.0,
+        0.0,
+        14.0
+      ],
+      "wins": 17
+    },
+    "Indiana Tech": {
+      "elo": 1495.4357196630488,
+      "games": 1,
+      "last_date": "2025-03-29",
+      "margins": [
+        -27.0
+      ],
+      "points_against": 27,
+      "points_for": 0,
+      "recent_against": [
+        27.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Iona": {
+      "elo": 1457.3355271589721,
+      "games": 20,
+      "last_date": "2026-04-24",
+      "margins": [
+        -60.0,
+        -28.0,
+        -5.0,
+        -12.0,
+        -22.0
+      ],
+      "points_against": 629,
+      "points_for": 217,
+      "recent_against": [
+        65.0,
+        47.0,
+        24.0,
+        19.0,
+        36.0
+      ],
+      "recent_for": [
+        5.0,
+        19.0,
+        19.0,
+        7.0,
+        14.0
+      ],
+      "wins": 4
+    },
+    "Iowa": {
+      "elo": 1493.0624125102747,
+      "games": 13,
+      "last_date": "2026-10-10",
+      "margins": [
+        2.0,
+        -15.0,
+        4.0,
+        -4.0,
+        -19.0
+      ],
+      "points_against": 420,
+      "points_for": 204,
+      "recent_against": [
+        22.0,
+        34.0,
+        10.0,
+        26.0,
+        39.0
+      ],
+      "recent_for": [
+        24.0,
+        19.0,
+        14.0,
+        22.0,
+        20.0
+      ],
+      "wins": 4
+    },
+    "Iowa Central CC": {
+      "elo": 1453.7479738511888,
+      "games": 31,
+      "last_date": "2026-10-24",
+      "margins": [
+        -14.0,
+        -4.0,
+        -48.0,
+        -47.0,
+        -38.0
+      ],
+      "points_against": 1241,
+      "points_for": 546,
+      "recent_against": [
+        24.0,
+        26.0,
+        62.0,
+        54.0,
+        45.0
+      ],
+      "recent_for": [
+        10.0,
+        22.0,
+        14.0,
+        7.0,
+        7.0
+      ],
+      "wins": 9
+    },
+    "Iowa State": {
+      "elo": 1700.6192436342114,
+      "games": 110,
+      "last_date": "2026-10-31",
+      "margins": [
+        4.0,
+        4.0,
+        48.0,
+        19.0,
+        19.0
+      ],
+      "points_against": 1776,
+      "points_for": 3502,
+      "recent_against": [
+        22.0,
+        22.0,
+        0.0,
+        20.0,
+        12.0
+      ],
+      "recent_for": [
+        26.0,
+        26.0,
+        48.0,
+        39.0,
+        31.0
+      ],
+      "wins": 81
+    },
+    "James Madison": {
+      "elo": 1451.242597767504,
+      "games": 7,
+      "last_date": "2025-04-25",
+      "margins": [
+        -26.0,
+        -27.0,
+        -26.0,
+        -26.0,
+        -29.0
+      ],
+      "points_against": 254,
+      "points_for": 22,
+      "recent_against": [
+        31.0,
+        27.0,
+        31.0,
+        31.0,
+        29.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        5.0,
+        5.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Kansas": {
+      "elo": 1465.9374910470408,
+      "games": 6,
+      "last_date": "2024-11-02",
+      "margins": [
+        -1.0,
+        -10.0,
+        -29.0,
+        -42.0,
+        -25.0
+      ],
+      "points_against": 181,
+      "points_for": 77,
+      "recent_against": [
+        1.0,
+        22.0,
+        43.0,
+        54.0,
+        37.0
+      ],
+      "recent_for": [
+        0.0,
+        12.0,
+        14.0,
+        12.0,
+        12.0
+      ],
+      "wins": 1
+    },
+    "Kansas State": {
+      "elo": 1467.073065519483,
+      "games": 5,
+      "last_date": "2026-04-18",
+      "margins": [
+        -36.0,
+        -14.0,
+        -23.0,
+        -26.0,
+        -19.0
+      ],
+      "points_against": 160,
+      "points_for": 42,
+      "recent_against": [
+        39.0,
+        19.0,
+        33.0,
+        38.0,
+        31.0
+      ],
+      "recent_for": [
+        3.0,
+        5.0,
+        10.0,
+        12.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Kennesaw State": {
+      "elo": 1451.9825803700537,
+      "games": 6,
+      "last_date": "2023-10-28",
+      "margins": [
+        -30.0,
+        -127.0,
+        -67.0,
+        -40.0,
+        -61.0
+      ],
+      "points_against": 392,
+      "points_for": 34,
+      "recent_against": [
+        35.0,
+        139.0,
+        67.0,
+        45.0,
+        68.0
+      ],
+      "recent_for": [
+        5.0,
+        12.0,
+        0.0,
+        5.0,
+        7.0
+      ],
+      "wins": 0
+    },
+    "Kentucky": {
+      "elo": 1558.6428666111933,
+      "games": 14,
+      "last_date": "2026-04-24",
+      "margins": [
+        -34.0,
+        -17.0,
+        -2.0,
+        19.0,
+        -5.0
+      ],
+      "points_against": 308,
+      "points_for": 364,
+      "recent_against": [
+        47.0,
+        39.0,
+        38.0,
+        14.0,
+        24.0
+      ],
+      "recent_for": [
+        13.0,
+        22.0,
+        36.0,
+        33.0,
+        19.0
+      ],
+      "wins": 9
+    },
+    "Kutztown": {
+      "elo": 1591.9131895689366,
+      "games": 61,
+      "last_date": "2026-10-24",
+      "margins": [
+        5.0,
+        -20.0,
+        -5.0,
+        6.0,
+        -33.0
+      ],
+      "points_against": 1380,
+      "points_for": 1239,
+      "recent_against": [
+        17.0,
+        41.0,
+        19.0,
+        26.0,
+        57.0
+      ],
+      "recent_for": [
+        22.0,
+        21.0,
+        14.0,
+        32.0,
+        24.0
+      ],
+      "wins": 26
+    },
+    "LSU": {
+      "elo": 1457.310908388984,
+      "games": 8,
+      "last_date": "2026-10-24",
+      "margins": [
+        -51.0,
+        -87.0,
+        2.0,
+        -10.0,
+        -44.0
+      ],
+      "points_against": 370,
+      "points_for": 106,
+      "recent_against": [
+        51.0,
+        87.0,
+        22.0,
+        48.0,
+        61.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        24.0,
+        38.0,
+        17.0
+      ],
+      "wins": 1
+    },
+    "Lander": {
+      "elo": 1451.338535748797,
+      "games": 11,
+      "last_date": "2025-03-22",
+      "margins": [
+        -12.0,
+        -38.0,
+        -22.0,
+        -5.0,
+        -3.0
+      ],
+      "points_against": 312,
+      "points_for": 90,
+      "recent_against": [
+        19.0,
+        38.0,
+        29.0,
+        22.0,
+        24.0
+      ],
+      "recent_for": [
+        7.0,
+        0.0,
+        7.0,
+        17.0,
+        21.0
+      ],
+      "wins": 1
+    },
+    "LeTourneau": {
+      "elo": 1492.2447408476094,
+      "games": 1,
+      "last_date": "2026-03-28",
+      "margins": [
+        -52.0
+      ],
+      "points_against": 52,
+      "points_for": 0,
+      "recent_against": [
+        52.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Lehigh": {
+      "elo": 1494.6776978650328,
+      "games": 1,
+      "last_date": "2023-02-25",
+      "margins": [
+        -45.0
+      ],
+      "points_against": 45,
+      "points_for": 0,
+      "recent_against": [
+        45.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Life": {
+      "elo": 1814.8302089182416,
+      "games": 88,
+      "last_date": "2026-10-17",
+      "margins": [
+        3.0,
+        -2.0,
+        25.0,
+        -17.0,
+        31.0
+      ],
+      "points_against": 1338,
+      "points_for": 3373,
+      "recent_against": [
+        21.0,
+        35.0,
+        22.0,
+        27.0,
+        15.0
+      ],
+      "recent_for": [
+        24.0,
+        33.0,
+        47.0,
+        10.0,
+        46.0
+      ],
+      "wins": 70
+    },
+    "Lindenwood": {
+      "elo": 1783.2158215955965,
+      "games": 107,
+      "last_date": "2026-11-07",
+      "margins": [
+        5.0,
+        20.0,
+        26.0,
+        19.0,
+        6.0
+      ],
+      "points_against": 1397,
+      "points_for": 4032,
+      "recent_against": [
+        24.0,
+        21.0,
+        3.0,
+        17.0,
+        27.0
+      ],
+      "recent_for": [
+        29.0,
+        41.0,
+        29.0,
+        36.0,
+        33.0
+      ],
+      "wins": 88
+    },
+    "Long Beach State": {
+      "elo": 1504.3532437762706,
+      "games": 15,
+      "last_date": "2026-10-18",
+      "margins": [
+        -8.0,
+        -36.0,
+        18.0,
+        4.0,
+        -14.0
+      ],
+      "points_against": 633,
+      "points_for": 233,
+      "recent_against": [
+        36.0,
+        36.0,
+        10.0,
+        17.0,
+        29.0
+      ],
+      "recent_for": [
+        28.0,
+        0.0,
+        28.0,
+        21.0,
+        15.0
+      ],
+      "wins": 4
+    },
+    "Louisville": {
+      "elo": 1777.5302506965782,
+      "games": 130,
+      "last_date": "2026-10-31",
+      "margins": [
+        75.0,
+        11.0,
+        5.0,
+        -19.0,
+        10.0
+      ],
+      "points_against": 1535,
+      "points_for": 4150,
+      "recent_against": [
+        0.0,
+        15.0,
+        22.0,
+        43.0,
+        14.0
+      ],
+      "recent_for": [
+        75.0,
+        26.0,
+        27.0,
+        24.0,
+        24.0
+      ],
+      "wins": 106
+    },
+    "Loyola Chicago": {
+      "elo": 1490.2926550629556,
+      "games": 2,
+      "last_date": "2025-03-29",
+      "margins": [
+        -42.0,
+        -40.0
+      ],
+      "points_against": 92,
+      "points_for": 10,
+      "recent_against": [
+        47.0,
+        45.0
+      ],
+      "recent_for": [
+        5.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Loyola New Orleans": {
+      "elo": 1502.1227745313877,
+      "games": 3,
+      "last_date": "2026-10-10",
+      "margins": [
+        9.0,
+        -38.0,
+        -29.0
+      ],
+      "points_against": 115,
+      "points_for": 57,
+      "recent_against": [
+        26.0,
+        48.0,
+        41.0
+      ],
+      "recent_for": [
+        35.0,
+        10.0,
+        12.0
+      ],
+      "wins": 1
+    },
+    "Loyola University Maryland": {
+      "elo": 1494.039742767526,
+      "games": 1,
+      "last_date": "2025-04-25",
+      "margins": [
+        -17.0
+      ],
+      "points_against": 27,
+      "points_for": 10,
+      "recent_against": [
+        27.0
+      ],
+      "recent_for": [
+        10.0
+      ],
+      "wins": 0
+    },
+    "Marian": {
+      "elo": 1451.695129375282,
+      "games": 23,
+      "last_date": "2026-10-16",
+      "margins": [
+        -7.0,
+        -2.0,
+        -5.0,
+        -12.0,
+        -26.0
+      ],
+      "points_against": 630,
+      "points_for": 342,
+      "recent_against": [
+        38.0,
+        30.0,
+        28.0,
+        32.0,
+        29.0
+      ],
+      "recent_for": [
+        31.0,
+        28.0,
+        23.0,
+        20.0,
+        3.0
+      ],
+      "wins": 4
+    },
+    "Marist": {
+      "elo": 1493.860513319646,
+      "games": 1,
+      "last_date": "2025-03-29",
+      "margins": [
+        -45.0
+      ],
+      "points_against": 45,
+      "points_for": 0,
+      "recent_against": [
+        45.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Mary Washington": {
+      "elo": 1556.279619293756,
+      "games": 111,
+      "last_date": "2026-10-31",
+      "margins": [
+        -49.0,
+        5.0,
+        -25.0,
+        31.0,
+        -38.0
+      ],
+      "points_against": 2302,
+      "points_for": 2794,
+      "recent_against": [
+        55.0,
+        26.0,
+        47.0,
+        19.0,
+        64.0
+      ],
+      "recent_for": [
+        6.0,
+        31.0,
+        22.0,
+        50.0,
+        26.0
+      ],
+      "wins": 58
+    },
+    "Maryland": {
+      "elo": 1463.6227440642738,
+      "games": 14,
+      "last_date": "2026-04-24",
+      "margins": [
+        -17.0,
+        -15.0,
+        5.0,
+        -48.0,
+        -40.0
+      ],
+      "points_against": 561,
+      "points_for": 146,
+      "recent_against": [
+        22.0,
+        27.0,
+        17.0,
+        62.0,
+        47.0
+      ],
+      "recent_for": [
+        5.0,
+        12.0,
+        22.0,
+        14.0,
+        7.0
+      ],
+      "wins": 3
+    },
+    "Massachusetts": {
+      "elo": 1478.785003576173,
+      "games": 3,
+      "last_date": "2025-04-26",
+      "margins": [
+        -12.0,
+        -45.0,
+        -19.0
+      ],
+      "points_against": 102,
+      "points_for": 26,
+      "recent_against": [
+        24.0,
+        45.0,
+        33.0
+      ],
+      "recent_for": [
+        12.0,
+        0.0,
+        14.0
+      ],
+      "wins": 0
+    },
+    "McKendree": {
+      "elo": 1381.7214125521823,
+      "games": 25,
+      "last_date": "2026-10-23",
+      "margins": [
+        -26.0,
+        -10.0,
+        -28.0,
+        -27.0,
+        -24.0
+      ],
+      "points_against": 1402,
+      "points_for": 207,
+      "recent_against": [
+        38.0,
+        31.0,
+        28.0,
+        37.0,
+        36.0
+      ],
+      "recent_for": [
+        12.0,
+        21.0,
+        0.0,
+        10.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Miami (OH)": {
+      "elo": 1491.917332859888,
+      "games": 1,
+      "last_date": "2022-03-26",
+      "margins": [
+        -24.0
+      ],
+      "points_against": 24,
+      "points_for": 0,
+      "recent_against": [
+        24.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Michigan": {
+      "elo": 1460.316492000692,
+      "games": 7,
+      "last_date": "2026-04-24",
+      "margins": [
+        -3.0,
+        -23.0,
+        -19.0,
+        -35.0,
+        -5.0
+      ],
+      "points_against": 185,
+      "points_for": 67,
+      "recent_against": [
+        15.0,
+        35.0,
+        26.0,
+        40.0,
+        17.0
+      ],
+      "recent_for": [
+        12.0,
+        12.0,
+        7.0,
+        5.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Michigan State": {
+      "elo": 1493.683271806505,
+      "games": 3,
+      "last_date": "2022-04-23",
+      "margins": [
+        -21.0,
+        17.0,
+        -60.0
+      ],
+      "points_against": 88,
+      "points_for": 24,
+      "recent_against": [
+        28.0,
+        0.0,
+        60.0
+      ],
+      "recent_for": [
+        7.0,
+        17.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "Middle Tennessee": {
+      "elo": 1483.091658174145,
+      "games": 3,
+      "last_date": "2026-04-03",
+      "margins": [
+        -42.0,
+        -38.0,
+        -16.0
+      ],
+      "points_against": 115,
+      "points_for": 19,
+      "recent_against": [
+        42.0,
+        38.0,
+        35.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        19.0
+      ],
+      "wins": 0
+    },
+    "Millennia Atlantic": {
+      "elo": 1595.8226643281914,
+      "games": 22,
+      "last_date": "2026-10-31",
+      "margins": [
+        5.0,
+        -17.0,
+        6.0,
+        2.0,
+        15.0
+      ],
+      "points_against": 359,
+      "points_for": 825,
+      "recent_against": [
+        21.0,
+        36.0,
+        17.0,
+        33.0,
+        24.0
+      ],
+      "recent_for": [
+        26.0,
+        19.0,
+        23.0,
+        35.0,
+        39.0
+      ],
+      "wins": 16
+    },
+    "Minnesota": {
+      "elo": 1431.6779548627335,
+      "games": 14,
+      "last_date": "2026-09-26",
+      "margins": [
+        -2.0,
+        -17.0,
+        -59.0,
+        -7.0,
+        -48.0
+      ],
+      "points_against": 466,
+      "points_for": 118,
+      "recent_against": [
+        7.0,
+        17.0,
+        71.0,
+        12.0,
+        48.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        12.0,
+        5.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "MiraCosta": {
+      "elo": 1483.564828572581,
+      "games": 3,
+      "last_date": "2026-10-17",
+      "margins": [
+        -10.0,
+        -48.0,
+        -52.0
+      ],
+      "points_against": 125,
+      "points_for": 15,
+      "recent_against": [
+        25.0,
+        48.0,
+        52.0
+      ],
+      "recent_for": [
+        15.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Mississippi": {
+      "elo": 1484.6570298656816,
+      "games": 2,
+      "last_date": "2025-04-12",
+      "margins": [
+        -59.0,
+        -31.0
+      ],
+      "points_against": 90,
+      "points_for": 0,
+      "recent_against": [
+        59.0,
+        31.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Mississippi State": {
+      "elo": 1489.9157229265252,
+      "games": 1,
+      "last_date": "2025-04-12",
+      "margins": [
+        -12.0
+      ],
+      "points_against": 17,
+      "points_for": 5,
+      "recent_against": [
+        17.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Missouri": {
+      "elo": 1475.22537384299,
+      "games": 6,
+      "last_date": "2026-05-09",
+      "margins": [
+        -15.0,
+        -48.0,
+        -69.0,
+        -20.0,
+        -41.0
+      ],
+      "points_against": 231,
+      "points_for": 48,
+      "recent_against": [
+        22.0,
+        60.0,
+        69.0,
+        25.0,
+        41.0
+      ],
+      "recent_for": [
+        7.0,
+        12.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "Missouri S&T": {
+      "elo": 1489.0575276647758,
+      "games": 1,
+      "last_date": "2025-09-19",
+      "margins": [
+        -79.0
+      ],
+      "points_against": 84,
+      "points_for": 5,
+      "recent_against": [
+        84.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Montana State": {
+      "elo": 1488.1522570607447,
+      "games": 1,
+      "last_date": "2024-09-14",
+      "margins": [
+        -10.0
+      ],
+      "points_against": 41,
+      "points_for": 31,
+      "recent_against": [
+        41.0
+      ],
+      "recent_for": [
+        31.0
+      ],
+      "wins": 0
+    },
+    "Mount St. Mary's": {
+      "elo": 1493.5047315222084,
+      "games": 47,
+      "last_date": "2026-10-17",
+      "margins": [
+        -56.0,
+        -30.0,
+        -5.0,
+        -58.0,
+        -52.0
+      ],
+      "points_against": 1515,
+      "points_for": 862,
+      "recent_against": [
+        61.0,
+        33.0,
+        31.0,
+        66.0,
+        62.0
+      ],
+      "recent_for": [
+        5.0,
+        3.0,
+        26.0,
+        8.0,
+        10.0
+      ],
+      "wins": 15
+    },
+    "Navy": {
+      "elo": 1857.6235615949931,
+      "games": 94,
+      "last_date": "2026-10-31",
+      "margins": [
+        56.0,
+        17.0,
+        52.0,
+        2.0,
+        64.0
+      ],
+      "points_against": 1377,
+      "points_for": 3845,
+      "recent_against": [
+        8.0,
+        10.0,
+        10.0,
+        28.0,
+        0.0
+      ],
+      "recent_for": [
+        64.0,
+        27.0,
+        62.0,
+        30.0,
+        64.0
+      ],
+      "wins": 79
+    },
+    "Nazareth": {
+      "elo": 1449.9822129872312,
+      "games": 14,
+      "last_date": "2025-04-25",
+      "margins": [
+        -34.0,
+        -38.0,
+        -28.0,
+        -21.0,
+        -31.0
+      ],
+      "points_against": 397,
+      "points_for": 100,
+      "recent_against": [
+        34.0,
+        38.0,
+        35.0,
+        33.0,
+        38.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        7.0,
+        12.0,
+        7.0
+      ],
+      "wins": 2
+    },
+    "Nebraska": {
+      "elo": 1401.3039509391028,
+      "games": 22,
+      "last_date": "2026-05-09",
+      "margins": [
+        -26.0,
+        -80.0,
+        -7.0,
+        -21.0,
+        -7.0
+      ],
+      "points_against": 888,
+      "points_for": 256,
+      "recent_against": [
+        33.0,
+        95.0,
+        26.0,
+        21.0,
+        26.0
+      ],
+      "recent_for": [
+        7.0,
+        15.0,
+        19.0,
+        0.0,
+        19.0
+      ],
+      "wins": 2
+    },
+    "Nevada": {
+      "elo": 1490.1830701487115,
+      "games": 1,
+      "last_date": "2022-10-22",
+      "margins": [
+        -9.0
+      ],
+      "points_against": 14,
+      "points_for": 5,
+      "recent_against": [
+        14.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Niagara": {
+      "elo": 1493.3442740391845,
+      "games": 1,
+      "last_date": "2025-03-01",
+      "margins": [
+        -64.0
+      ],
+      "points_against": 64,
+      "points_for": 0,
+      "recent_against": [
+        64.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Norco": {
+      "elo": 1493.4284051728685,
+      "games": 1,
+      "last_date": "2023-03-18",
+      "margins": [
+        -51.0
+      ],
+      "points_against": 63,
+      "points_for": 12,
+      "recent_against": [
+        63.0
+      ],
+      "recent_for": [
+        12.0
+      ],
+      "wins": 0
+    },
+    "North Carolina": {
+      "elo": 1460.1721339553133,
+      "games": 11,
+      "last_date": "2024-09-07",
+      "margins": [
+        -35.0,
+        -14.0,
+        -5.0,
+        -31.0,
+        -46.0
+      ],
+      "points_against": 297,
+      "points_for": 102,
+      "recent_against": [
+        48.0,
+        19.0,
+        24.0,
+        31.0,
+        61.0
+      ],
+      "recent_for": [
+        13.0,
+        5.0,
+        19.0,
+        0.0,
+        15.0
+      ],
+      "wins": 2
+    },
+    "North Carolina State": {
+      "elo": 1460.0025006840349,
+      "games": 19,
+      "last_date": "2026-09-19",
+      "margins": [
+        11.0,
+        21.0,
+        -60.0,
+        -15.0,
+        -1.0
+      ],
+      "points_against": 604,
+      "points_for": 153,
+      "recent_against": [
+        10.0,
+        5.0,
+        60.0,
+        20.0,
+        1.0
+      ],
+      "recent_for": [
+        21.0,
+        26.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "wins": 4
+    },
+    "North Georgia": {
+      "elo": 1491.258687468598,
+      "games": 1,
+      "last_date": "2026-04-11",
+      "margins": [
+        -33.0
+      ],
+      "points_against": 33,
+      "points_for": 0,
+      "recent_against": [
+        33.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "North Texas": {
+      "elo": 1418.0565979585708,
+      "games": 10,
+      "last_date": "2026-10-24",
+      "margins": [
+        -60.0,
+        -22.0,
+        -18.0,
+        -29.0,
+        -44.0
+      ],
+      "points_against": 470,
+      "points_for": 53,
+      "recent_against": [
+        68.0,
+        29.0,
+        25.0,
+        41.0,
+        51.0
+      ],
+      "recent_for": [
+        8.0,
+        7.0,
+        7.0,
+        12.0,
+        7.0
+      ],
+      "wins": 0
+    },
+    "Northeastern": {
+      "elo": 1431.9654032574967,
+      "games": 12,
+      "last_date": "2026-03-28",
+      "margins": [
+        -29.0,
+        -55.0,
+        -16.0,
+        -9.0,
+        -2.0
+      ],
+      "points_against": 384,
+      "points_for": 124,
+      "recent_against": [
+        29.0,
+        55.0,
+        31.0,
+        19.0,
+        19.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        15.0,
+        10.0,
+        17.0
+      ],
+      "wins": 0
+    },
+    "Northern Arizona": {
+      "elo": 1484.022422471118,
+      "games": 2,
+      "last_date": "2026-01-23",
+      "margins": [
+        -82.0,
+        -84.0
+      ],
+      "points_against": 166,
+      "points_for": 0,
+      "recent_against": [
+        82.0,
+        84.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Northern Iowa": {
+      "elo": 1485.9444139882407,
+      "games": 2,
+      "last_date": "2025-09-13",
+      "margins": [
+        -12.0,
+        -39.0
+      ],
+      "points_against": 90,
+      "points_for": 39,
+      "recent_against": [
+        31.0,
+        59.0
+      ],
+      "recent_for": [
+        19.0,
+        20.0
+      ],
+      "wins": 0
+    },
+    "Norwich": {
+      "elo": 1502.3662374223368,
+      "games": 2,
+      "last_date": "2024-03-16",
+      "margins": [
+        -32.0,
+        12.0
+      ],
+      "points_against": 49,
+      "points_for": 29,
+      "recent_against": [
+        44.0,
+        5.0
+      ],
+      "recent_for": [
+        12.0,
+        17.0
+      ],
+      "wins": 1
+    },
+    "Notre Dame": {
+      "elo": 1519.247275386867,
+      "games": 30,
+      "last_date": "2026-10-24",
+      "margins": [
+        19.0,
+        7.0,
+        -3.0,
+        -45.0,
+        -90.0
+      ],
+      "points_against": 738,
+      "points_for": 444,
+      "recent_against": [
+        0.0,
+        17.0,
+        10.0,
+        48.0,
+        90.0
+      ],
+      "recent_for": [
+        19.0,
+        24.0,
+        7.0,
+        3.0,
+        0.0
+      ],
+      "wins": 10
+    },
+    "Ohio": {
+      "elo": 1440.4434876295131,
+      "games": 10,
+      "last_date": "2026-03-07",
+      "margins": [
+        -51.0,
+        -33.0,
+        -85.0,
+        -104.0,
+        -29.0
+      ],
+      "points_against": 452,
+      "points_for": 61,
+      "recent_against": [
+        51.0,
+        38.0,
+        85.0,
+        109.0,
+        29.0
+      ],
+      "recent_for": [
+        0.0,
+        5.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Ohio State": {
+      "elo": 1452.329695127967,
+      "games": 16,
+      "last_date": "2026-10-31",
+      "margins": [
+        -39.0,
+        -8.0,
+        -4.0,
+        -20.0,
+        -2.0
+      ],
+      "points_against": 509,
+      "points_for": 302,
+      "recent_against": [
+        55.0,
+        25.0,
+        24.0,
+        41.0,
+        44.0
+      ],
+      "recent_for": [
+        16.0,
+        17.0,
+        20.0,
+        21.0,
+        42.0
+      ],
+      "wins": 3
+    },
+    "Oklahoma": {
+      "elo": 1438.5106726376985,
+      "games": 11,
+      "last_date": "2026-09-05",
+      "margins": [
+        -6.0,
+        0.0,
+        -45.0,
+        -47.0,
+        -47.0
+      ],
+      "points_against": 415,
+      "points_for": 126,
+      "recent_against": [
+        21.0,
+        45.0,
+        45.0,
+        59.0,
+        54.0
+      ],
+      "recent_for": [
+        15.0,
+        45.0,
+        0.0,
+        12.0,
+        7.0
+      ],
+      "wins": 1
+    },
+    "Oklahoma State": {
+      "elo": 1477.1757523099873,
+      "games": 3,
+      "last_date": "2025-10-25",
+      "margins": [
+        -26.0,
+        -38.0,
+        -114.0
+      ],
+      "points_against": 183,
+      "points_for": 5,
+      "recent_against": [
+        26.0,
+        38.0,
+        119.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Oregon": {
+      "elo": 1529.9586507833487,
+      "games": 24,
+      "last_date": "2026-05-10",
+      "margins": [
+        -34.0,
+        -42.0,
+        9.0,
+        5.0,
+        23.0
+      ],
+      "points_against": 581,
+      "points_for": 380,
+      "recent_against": [
+        34.0,
+        54.0,
+        24.0,
+        21.0,
+        5.0
+      ],
+      "recent_for": [
+        0.0,
+        12.0,
+        33.0,
+        26.0,
+        28.0
+      ],
+      "wins": 10
+    },
+    "Oregon State": {
+      "elo": 1417.4932554940488,
+      "games": 11,
+      "last_date": "2026-02-07",
+      "margins": [
+        -38.0,
+        -27.0,
+        -16.0,
+        -66.0,
+        -26.0
+      ],
+      "points_against": 444,
+      "points_for": 117,
+      "recent_against": [
+        59.0,
+        36.0,
+        40.0,
+        66.0,
+        45.0
+      ],
+      "recent_for": [
+        21.0,
+        9.0,
+        24.0,
+        0.0,
+        19.0
+      ],
+      "wins": 0
+    },
+    "Penn": {
+      "elo": 1469.3823878071034,
+      "games": 4,
+      "last_date": "2024-04-20",
+      "margins": [
+        -69.0,
+        -91.0,
+        -19.0,
+        -21.0
+      ],
+      "points_against": 217,
+      "points_for": 17,
+      "recent_against": [
+        69.0,
+        91.0,
+        24.0,
+        33.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        5.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Penn State": {
+      "elo": 1442.394220266835,
+      "games": 55,
+      "last_date": "2026-10-31",
+      "margins": [
+        -54.0,
+        -21.0,
+        -35.0,
+        -31.0,
+        -64.0
+      ],
+      "points_against": 1834,
+      "points_for": 1004,
+      "recent_against": [
+        71.0,
+        31.0,
+        43.0,
+        46.0,
+        64.0
+      ],
+      "recent_for": [
+        17.0,
+        10.0,
+        8.0,
+        15.0,
+        0.0
+      ],
+      "wins": 14
+    },
+    "Pitt": {
+      "elo": 1468.3768824736644,
+      "games": 9,
+      "last_date": "2025-10-18",
+      "margins": [
+        -40.0,
+        -50.0,
+        -60.0,
+        7.0,
+        -74.0
+      ],
+      "points_against": 415,
+      "points_for": 52,
+      "recent_against": [
+        40.0,
+        50.0,
+        65.0,
+        5.0,
+        77.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        5.0,
+        12.0,
+        3.0
+      ],
+      "wins": 1
+    },
+    "Pitt State": {
+      "elo": 1488.5715039272727,
+      "games": 1,
+      "last_date": "2025-03-22",
+      "margins": [
+        -44.0
+      ],
+      "points_against": 44,
+      "points_for": 0,
+      "recent_against": [
+        44.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Princeton": {
+      "elo": 1490.829690688876,
+      "games": 2,
+      "last_date": "2024-04-20",
+      "margins": [
+        -19.0,
+        -31.0
+      ],
+      "points_against": 57,
+      "points_for": 7,
+      "recent_against": [
+        26.0,
+        31.0
+      ],
+      "recent_for": [
+        7.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Principia": {
+      "elo": 1531.3699829837624,
+      "games": 9,
+      "last_date": "2025-03-22",
+      "margins": [
+        18.0,
+        17.0,
+        -10.0,
+        32.0,
+        6.0
+      ],
+      "points_against": 127,
+      "points_for": 163,
+      "recent_against": [
+        7.0,
+        7.0,
+        17.0,
+        7.0,
+        20.0
+      ],
+      "recent_for": [
+        25.0,
+        24.0,
+        7.0,
+        39.0,
+        26.0
+      ],
+      "wins": 5
+    },
+    "Purdue": {
+      "elo": 1484.1837744066072,
+      "games": 6,
+      "last_date": "2026-03-28",
+      "margins": [
+        -5.0,
+        -44.0,
+        5.0,
+        -41.0,
+        -41.0
+      ],
+      "points_against": 162,
+      "points_for": 19,
+      "recent_against": [
+        12.0,
+        44.0,
+        7.0,
+        41.0,
+        41.0
+      ],
+      "recent_for": [
+        7.0,
+        0.0,
+        12.0,
+        0.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "Queens": {
+      "elo": 1687.9530574592695,
+      "games": 133,
+      "last_date": "2026-10-30",
+      "margins": [
+        -1.0,
+        14.0,
+        4.0,
+        24.0,
+        -3.0
+      ],
+      "points_against": 2638,
+      "points_for": 3849,
+      "recent_against": [
+        22.0,
+        12.0,
+        29.0,
+        14.0,
+        24.0
+      ],
+      "recent_for": [
+        21.0,
+        26.0,
+        33.0,
+        38.0,
+        21.0
+      ],
+      "wins": 91
+    },
+    "Rice": {
+      "elo": 1499.8216884329856,
+      "games": 2,
+      "last_date": "2025-10-04",
+      "margins": [
+        -83.0,
+        1.0
+      ],
+      "points_against": 83,
+      "points_for": 1,
+      "recent_against": [
+        83.0,
+        0.0
+      ],
+      "recent_for": [
+        0.0,
+        1.0
+      ],
+      "wins": 1
+    },
+    "Rio Grande": {
+      "elo": 1459.6578049328039,
+      "games": 13,
+      "last_date": "2026-08-29",
+      "margins": [
+        -10.0,
+        -3.0,
+        -19.0,
+        -47.0,
+        -29.0
+      ],
+      "points_against": 373,
+      "points_for": 148,
+      "recent_against": [
+        17.0,
+        10.0,
+        31.0,
+        47.0,
+        36.0
+      ],
+      "recent_for": [
+        7.0,
+        7.0,
+        12.0,
+        0.0,
+        7.0
+      ],
+      "wins": 1
+    },
+    "Rowan": {
+      "elo": 1479.127682598916,
+      "games": 3,
+      "last_date": "2024-03-16",
+      "margins": [
+        -24.0,
+        -5.0,
+        -12.0
+      ],
+      "points_against": 74,
+      "points_for": 33,
+      "recent_against": [
+        31.0,
+        24.0,
+        19.0
+      ],
+      "recent_for": [
+        7.0,
+        19.0,
+        7.0
+      ],
+      "wins": 0
+    },
+    "Rutgers": {
+      "elo": 1496.0950173593747,
+      "games": 1,
+      "last_date": "2026-03-28",
+      "margins": [
+        -59.0
+      ],
+      "points_against": 59,
+      "points_for": 0,
+      "recent_against": [
+        59.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Sacramento State": {
+      "elo": 1456.6665593630435,
+      "games": 6,
+      "last_date": "2026-02-21",
+      "margins": [
+        -36.0,
+        -47.0,
+        -31.0,
+        -17.0,
+        -135.0
+      ],
+      "points_against": 346,
+      "points_for": 56,
+      "recent_against": [
+        53.0,
+        47.0,
+        36.0,
+        31.0,
+        141.0
+      ],
+      "recent_for": [
+        17.0,
+        0.0,
+        5.0,
+        14.0,
+        6.0
+      ],
+      "wins": 0
+    },
+    "Salisbury": {
+      "elo": 1488.0428932559817,
+      "games": 2,
+      "last_date": "2024-04-26",
+      "margins": [
+        -10.0,
+        -37.0
+      ],
+      "points_against": 73,
+      "points_for": 26,
+      "recent_against": [
+        31.0,
+        42.0
+      ],
+      "recent_for": [
+        21.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Sam Houston State": {
+      "elo": 1506.650552404448,
+      "games": 21,
+      "last_date": "2026-09-26",
+      "margins": [
+        12.0,
+        -5.0,
+        -34.0,
+        19.0,
+        -36.0
+      ],
+      "points_against": 590,
+      "points_for": 455,
+      "recent_against": [
+        5.0,
+        19.0,
+        34.0,
+        7.0,
+        43.0
+      ],
+      "recent_for": [
+        17.0,
+        14.0,
+        0.0,
+        26.0,
+        7.0
+      ],
+      "wins": 9
+    },
+    "San Diego": {
+      "elo": 1595.3298317370775,
+      "games": 89,
+      "last_date": "2026-10-18",
+      "margins": [
+        -18.0,
+        -19.0,
+        -2.0,
+        -4.0,
+        5.0
+      ],
+      "points_against": 1617,
+      "points_for": 2569,
+      "recent_against": [
+        28.0,
+        26.0,
+        19.0,
+        21.0,
+        17.0
+      ],
+      "recent_for": [
+        10.0,
+        7.0,
+        17.0,
+        17.0,
+        22.0
+      ],
+      "wins": 61
+    },
+    "San Diego State": {
+      "elo": 1409.7975576037093,
+      "games": 17,
+      "last_date": "2026-10-24",
+      "margins": [
+        -39.0,
+        -41.0,
+        -41.0,
+        -5.0,
+        -34.0
+      ],
+      "points_against": 769,
+      "points_for": 132,
+      "recent_against": [
+        44.0,
+        48.0,
+        41.0,
+        22.0,
+        51.0
+      ],
+      "recent_for": [
+        5.0,
+        7.0,
+        0.0,
+        17.0,
+        17.0
+      ],
+      "wins": 0
+    },
+    "San Jose State": {
+      "elo": 1480.6518783822664,
+      "games": 3,
+      "last_date": "2024-05-19",
+      "margins": [
+        -46.0,
+        -28.0,
+        -9.0
+      ],
+      "points_against": 122,
+      "points_for": 39,
+      "recent_against": [
+        53.0,
+        38.0,
+        31.0
+      ],
+      "recent_for": [
+        7.0,
+        10.0,
+        22.0
+      ],
+      "wins": 0
+    },
+    "Santa Clara": {
+      "elo": 1417.7829159919684,
+      "games": 13,
+      "last_date": "2025-12-06",
+      "margins": [
+        -12.0,
+        -46.0,
+        -65.0,
+        -111.0,
+        -116.0
+      ],
+      "points_against": 717,
+      "points_for": 104,
+      "recent_against": [
+        24.0,
+        46.0,
+        68.0,
+        111.0,
+        119.0
+      ],
+      "recent_for": [
+        12.0,
+        0.0,
+        3.0,
+        0.0,
+        3.0
+      ],
+      "wins": 0
+    },
+    "Siena": {
+      "elo": 1429.5416570602279,
+      "games": 22,
+      "last_date": "2026-10-17",
+      "margins": [
+        -40.0,
+        -12.0,
+        -5.0,
+        -13.0,
+        -14.0
+      ],
+      "points_against": 596,
+      "points_for": 269,
+      "recent_against": [
+        50.0,
+        36.0,
+        22.0,
+        21.0,
+        31.0
+      ],
+      "recent_for": [
+        10.0,
+        24.0,
+        17.0,
+        8.0,
+        17.0
+      ],
+      "wins": 2
+    },
+    "South Carolina": {
+      "elo": 1484.3138493189115,
+      "games": 29,
+      "last_date": "2026-10-10",
+      "margins": [
+        -9.0,
+        -28.0,
+        -14.0,
+        5.0,
+        12.0
+      ],
+      "points_against": 702,
+      "points_for": 404,
+      "recent_against": [
+        26.0,
+        28.0,
+        26.0,
+        10.0,
+        3.0
+      ],
+      "recent_for": [
+        17.0,
+        0.0,
+        12.0,
+        15.0,
+        15.0
+      ],
+      "wins": 9
+    },
+    "South Florida": {
+      "elo": 1482.1815068345409,
+      "games": 2,
+      "last_date": "2026-03-28",
+      "margins": [
+        -97.0,
+        -56.0
+      ],
+      "points_against": 156,
+      "points_for": 3,
+      "recent_against": [
+        97.0,
+        59.0
+      ],
+      "recent_for": [
+        0.0,
+        3.0
+      ],
+      "wins": 0
+    },
+    "Southern Illinois": {
+      "elo": 1489.3633492299923,
+      "games": 1,
+      "last_date": "2021-10-02",
+      "margins": [
+        -66.0
+      ],
+      "points_against": 71,
+      "points_for": 5,
+      "recent_against": [
+        71.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Southern Methodist": {
+      "elo": 1493.0425347698083,
+      "games": 1,
+      "last_date": "2026-03-07",
+      "margins": [
+        -52.0
+      ],
+      "points_against": 52,
+      "points_for": 0,
+      "recent_against": [
+        52.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Southern Nazarene": {
+      "elo": 1584.7360290105134,
+      "games": 73,
+      "last_date": "2026-10-31",
+      "margins": [
+        47.0,
+        29.0,
+        60.0,
+        38.0,
+        2.0
+      ],
+      "points_against": 1490,
+      "points_for": 1847,
+      "recent_against": [
+        7.0,
+        12.0,
+        3.0,
+        7.0,
+        33.0
+      ],
+      "recent_for": [
+        54.0,
+        41.0,
+        63.0,
+        45.0,
+        35.0
+      ],
+      "wins": 40
+    },
+    "Southern Virginia": {
+      "elo": 1389.142542375604,
+      "games": 35,
+      "last_date": "2026-10-24",
+      "margins": [
+        -5.0,
+        -42.0,
+        -56.0,
+        -32.0,
+        -31.0
+      ],
+      "points_against": 1524,
+      "points_for": 457,
+      "recent_against": [
+        22.0,
+        45.0,
+        64.0,
+        49.0,
+        50.0
+      ],
+      "recent_for": [
+        17.0,
+        3.0,
+        8.0,
+        17.0,
+        19.0
+      ],
+      "wins": 4
+    },
+    "St. Bonaventure": {
+      "elo": 1768.1695738951378,
+      "games": 145,
+      "last_date": "2026-11-07",
+      "margins": [
+        1.0,
+        -6.0,
+        22.0,
+        33.0,
+        19.0
+      ],
+      "points_against": 2034,
+      "points_for": 3801,
+      "recent_against": [
+        21.0,
+        20.0,
+        7.0,
+        24.0,
+        10.0
+      ],
+      "recent_for": [
+        22.0,
+        14.0,
+        29.0,
+        57.0,
+        29.0
+      ],
+      "wins": 102
+    },
+    "St. Louis": {
+      "elo": 1484.1533179674602,
+      "games": 2,
+      "last_date": "2023-04-01",
+      "margins": [
+        -123.0,
+        -29.0
+      ],
+      "points_against": 160,
+      "points_for": 8,
+      "recent_against": [
+        126.0,
+        34.0
+      ],
+      "recent_for": [
+        3.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "St. Mary's": {
+      "elo": 1776.663851844175,
+      "games": 93,
+      "last_date": "2026-10-24",
+      "margins": [
+        2.0,
+        -19.0,
+        17.0,
+        19.0,
+        -2.0
+      ],
+      "points_against": 1559,
+      "points_for": 4547,
+      "recent_against": [
+        17.0,
+        31.0,
+        7.0,
+        14.0,
+        30.0
+      ],
+      "recent_for": [
+        19.0,
+        12.0,
+        24.0,
+        33.0,
+        28.0
+      ],
+      "wins": 75
+    },
+    "St. Thomas": {
+      "elo": 1472.401530444495,
+      "games": 16,
+      "last_date": "2026-10-31",
+      "margins": [
+        -7.0,
+        -56.0,
+        -8.0,
+        -4.0,
+        -15.0
+      ],
+      "points_against": 660,
+      "points_for": 363,
+      "recent_against": [
+        30.0,
+        73.0,
+        33.0,
+        33.0,
+        39.0
+      ],
+      "recent_for": [
+        23.0,
+        17.0,
+        25.0,
+        29.0,
+        24.0
+      ],
+      "wins": 4
+    },
+    "Stanford": {
+      "elo": 1454.8418338967197,
+      "games": 9,
+      "last_date": "2025-10-11",
+      "margins": [
+        -58.0,
+        -16.0,
+        -19.0,
+        -73.0,
+        -66.0
+      ],
+      "points_against": 373,
+      "points_for": 135,
+      "recent_against": [
+        58.0,
+        26.0,
+        40.0,
+        92.0,
+        66.0
+      ],
+      "recent_for": [
+        0.0,
+        10.0,
+        21.0,
+        19.0,
+        0.0
+      ],
+      "wins": 1
+    },
+    "Stony Brook": {
+      "elo": 1481.549249410509,
+      "games": 3,
+      "last_date": "2025-03-29",
+      "margins": [
+        -22.0,
+        -1.0,
+        -50.0
+      ],
+      "points_against": 78,
+      "points_for": 5,
+      "recent_against": [
+        27.0,
+        1.0,
+        50.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Syracuse": {
+      "elo": 1436.5413455645682,
+      "games": 13,
+      "last_date": "2026-10-17",
+      "margins": [
+        -45.0,
+        -42.0,
+        -51.0,
+        -42.0,
+        -134.0
+      ],
+      "points_against": 768,
+      "points_for": 65,
+      "recent_against": [
+        57.0,
+        42.0,
+        51.0,
+        42.0,
+        134.0
+      ],
+      "recent_for": [
+        12.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "TCU": {
+      "elo": 1491.6101641549258,
+      "games": 1,
+      "last_date": "2023-10-14",
+      "margins": [
+        -24.0
+      ],
+      "points_against": 29,
+      "points_for": 5,
+      "recent_against": [
+        29.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Temple": {
+      "elo": 1490.9686259381428,
+      "games": 1,
+      "last_date": "2022-03-26",
+      "margins": [
+        -53.0
+      ],
+      "points_against": 53,
+      "points_for": 0,
+      "recent_against": [
+        53.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Tennessee": {
+      "elo": 1580.8141900975102,
+      "games": 117,
+      "last_date": "2026-10-24",
+      "margins": [
+        1.0,
+        21.0,
+        -12.0,
+        110.0,
+        44.0
+      ],
+      "points_against": 1922,
+      "points_for": 3191,
+      "recent_against": [
+        0.0,
+        17.0,
+        15.0,
+        0.0,
+        17.0
+      ],
+      "recent_for": [
+        1.0,
+        38.0,
+        3.0,
+        110.0,
+        61.0
+      ],
+      "wins": 71
+    },
+    "Tennessee Tech": {
+      "elo": 1477.3106546637955,
+      "games": 3,
+      "last_date": "2026-08-29",
+      "margins": [
+        -36.0,
+        -43.0,
+        -21.0
+      ],
+      "points_against": 112,
+      "points_for": 12,
+      "recent_against": [
+        41.0,
+        43.0,
+        28.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        7.0
+      ],
+      "wins": 0
+    },
+    "Texas": {
+      "elo": 1432.0450215618073,
+      "games": 9,
+      "last_date": "2026-10-17",
+      "margins": [
+        -7.0,
+        -103.0,
+        -38.0,
+        -12.0,
+        -48.0
+      ],
+      "points_against": 421,
+      "points_for": 78,
+      "recent_against": [
+        19.0,
+        103.0,
+        38.0,
+        24.0,
+        72.0
+      ],
+      "recent_for": [
+        12.0,
+        0.0,
+        0.0,
+        12.0,
+        24.0
+      ],
+      "wins": 0
+    },
+    "Texas A&M": {
+      "elo": 1605.5154374627289,
+      "games": 99,
+      "last_date": "2026-10-31",
+      "margins": [
+        36.0,
+        28.0,
+        48.0,
+        44.0,
+        31.0
+      ],
+      "points_against": 1715,
+      "points_for": 3190,
+      "recent_against": [
+        7.0,
+        10.0,
+        24.0,
+        7.0,
+        10.0
+      ],
+      "recent_for": [
+        43.0,
+        38.0,
+        72.0,
+        51.0,
+        41.0
+      ],
+      "wins": 65
+    },
+    "Texas A&M Corpus Christi": {
+      "elo": 1485.7066450439042,
+      "games": 2,
+      "last_date": "2026-03-28",
+      "margins": [
+        -101.0,
+        -50.0
+      ],
+      "points_against": 151,
+      "points_for": 0,
+      "recent_against": [
+        101.0,
+        50.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Texas State": {
+      "elo": 1442.8418903532447,
+      "games": 8,
+      "last_date": "2026-10-31",
+      "margins": [
+        -26.0,
+        -17.0,
+        -60.0,
+        -38.0,
+        -31.0
+      ],
+      "points_against": 307,
+      "points_for": 61,
+      "recent_against": [
+        31.0,
+        24.0,
+        70.0,
+        38.0,
+        41.0
+      ],
+      "recent_for": [
+        5.0,
+        7.0,
+        10.0,
+        0.0,
+        10.0
+      ],
+      "wins": 0
+    },
+    "Texas Tech": {
+      "elo": 1464.2753197986858,
+      "games": 5,
+      "last_date": "2026-10-02",
+      "margins": [
+        -43.0,
+        -141.0,
+        -54.0,
+        -33.0,
+        -28.0
+      ],
+      "points_against": 319,
+      "points_for": 20,
+      "recent_against": [
+        43.0,
+        141.0,
+        59.0,
+        38.0,
+        38.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "wins": 0
+    },
+    "Thomas More": {
+      "elo": 1452.6394110492427,
+      "games": 13,
+      "last_date": "2026-10-31",
+      "margins": [
+        -9.0,
+        -25.0,
+        -33.0,
+        -52.0,
+        -10.0
+      ],
+      "points_against": 434,
+      "points_for": 182,
+      "recent_against": [
+        36.0,
+        46.0,
+        38.0,
+        55.0,
+        24.0
+      ],
+      "recent_for": [
+        27.0,
+        21.0,
+        5.0,
+        3.0,
+        14.0
+      ],
+      "wins": 2
+    },
+    "Trine": {
+      "elo": 1502.6001806485492,
+      "games": 2,
+      "last_date": "2024-04-06",
+      "margins": [
+        -17.0,
+        14.0
+      ],
+      "points_against": 29,
+      "points_for": 26,
+      "recent_against": [
+        22.0,
+        7.0
+      ],
+      "recent_for": [
+        5.0,
+        21.0
+      ],
+      "wins": 1
+    },
+    "Truman State": {
+      "elo": 1488.5775741106204,
+      "games": 1,
+      "last_date": "2021-09-25",
+      "margins": [
+        -92.0
+      ],
+      "points_against": 92,
+      "points_for": 0,
+      "recent_against": [
+        92.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Tulane": {
+      "elo": 1488.626207836348,
+      "games": 2,
+      "last_date": "2026-04-03",
+      "margins": [
+        -25.0,
+        -32.0
+      ],
+      "points_against": 57,
+      "points_for": 0,
+      "recent_against": [
+        25.0,
+        32.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "U Chicago": {
+      "elo": 1496.2178881735108,
+      "games": 1,
+      "last_date": "2026-03-28",
+      "margins": [
+        -17.0
+      ],
+      "points_against": 31,
+      "points_for": 14,
+      "recent_against": [
+        31.0
+      ],
+      "recent_for": [
+        14.0
+      ],
+      "wins": 0
+    },
+    "UC Davis": {
+      "elo": 1484.743531818123,
+      "games": 4,
+      "last_date": "2026-02-01",
+      "margins": [
+        0.0,
+        -33.0,
+        -87.0,
+        -113.0
+      ],
+      "points_against": 262,
+      "points_for": 29,
+      "recent_against": [
+        14.0,
+        45.0,
+        90.0,
+        113.0
+      ],
+      "recent_for": [
+        14.0,
+        12.0,
+        3.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "UC Santa Barbara": {
+      "elo": 1450.988026954131,
+      "games": 11,
+      "last_date": "2025-11-23",
+      "margins": [
+        -76.0,
+        -119.0,
+        -81.0,
+        0.0,
+        -118.0
+      ],
+      "points_against": 760,
+      "points_for": 54,
+      "recent_against": [
+        88.0,
+        119.0,
+        81.0,
+        27.0,
+        118.0
+      ],
+      "recent_for": [
+        12.0,
+        0.0,
+        0.0,
+        27.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "UC Santa Cruz": {
+      "elo": 1467.311411846819,
+      "games": 6,
+      "last_date": "2025-11-20",
+      "margins": [
+        -12.0,
+        -85.0,
+        -109.0,
+        -90.0,
+        -99.0
+      ],
+      "points_against": 424,
+      "points_for": 24,
+      "recent_against": [
+        17.0,
+        85.0,
+        109.0,
+        95.0,
+        99.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        0.0,
+        5.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "UCLA": {
+      "elo": 1467.6140482261142,
+      "games": 40,
+      "last_date": "2026-10-31",
+      "margins": [
+        -9.0,
+        -77.0,
+        -15.0,
+        -24.0,
+        -2.0
+      ],
+      "points_against": 1341,
+      "points_for": 711,
+      "recent_against": [
+        38.0,
+        91.0,
+        32.0,
+        50.0,
+        35.0
+      ],
+      "recent_for": [
+        29.0,
+        14.0,
+        17.0,
+        26.0,
+        33.0
+      ],
+      "wins": 10
+    },
+    "UHSP": {
+      "elo": 1458.6825819782784,
+      "games": 6,
+      "last_date": "2026-05-09",
+      "margins": [
+        -48.0,
+        -19.0,
+        -7.0,
+        -2.0,
+        -17.0
+      ],
+      "points_against": 197,
+      "points_for": 68,
+      "recent_against": [
+        48.0,
+        40.0,
+        14.0,
+        28.0,
+        31.0
+      ],
+      "recent_for": [
+        0.0,
+        21.0,
+        7.0,
+        26.0,
+        14.0
+      ],
+      "wins": 0
+    },
+    "UNC Charlotte": {
+      "elo": 1488.7520930665562,
+      "games": 8,
+      "last_date": "2026-04-24",
+      "margins": [
+        -34.0,
+        -33.0,
+        3.0,
+        -33.0,
+        10.0
+      ],
+      "points_against": 210,
+      "points_for": 56,
+      "recent_against": [
+        34.0,
+        43.0,
+        19.0,
+        33.0,
+        14.0
+      ],
+      "recent_for": [
+        0.0,
+        10.0,
+        22.0,
+        0.0,
+        24.0
+      ],
+      "wins": 2
+    },
+    "UNC Wilmington": {
+      "elo": 1475.120247692788,
+      "games": 7,
+      "last_date": "2025-02-22",
+      "margins": [
+        -36.0,
+        -33.0,
+        -14.0,
+        -22.0,
+        -26.0
+      ],
+      "points_against": 194,
+      "points_for": 53,
+      "recent_against": [
+        36.0,
+        38.0,
+        19.0,
+        22.0,
+        33.0
+      ],
+      "recent_for": [
+        0.0,
+        5.0,
+        5.0,
+        0.0,
+        7.0
+      ],
+      "wins": 1
+    },
+    "USC": {
+      "elo": 1460.2595423367159,
+      "games": 8,
+      "last_date": "2025-09-27",
+      "margins": [
+        -3.0,
+        -26.0,
+        -60.0,
+        -38.0,
+        -31.0
+      ],
+      "points_against": 287,
+      "points_for": 60,
+      "recent_against": [
+        24.0,
+        26.0,
+        60.0,
+        38.0,
+        36.0
+      ],
+      "recent_for": [
+        21.0,
+        0.0,
+        0.0,
+        0.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "UT San Antonio": {
+      "elo": 1461.7826411084081,
+      "games": 5,
+      "last_date": "2025-03-29",
+      "margins": [
+        -2.0,
+        -12.0,
+        -9.0,
+        -24.0,
+        -27.0
+      ],
+      "points_against": 111,
+      "points_for": 37,
+      "recent_against": [
+        17.0,
+        19.0,
+        14.0,
+        29.0,
+        32.0
+      ],
+      "recent_for": [
+        15.0,
+        7.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "UTEP": {
+      "elo": 1480.0706940078935,
+      "games": 3,
+      "last_date": "2024-10-27",
+      "margins": [
+        -85.0,
+        -64.0,
+        -51.0
+      ],
+      "points_against": 200,
+      "points_for": 0,
+      "recent_against": [
+        85.0,
+        64.0,
+        51.0
+      ],
+      "recent_for": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "UW Whitewater": {
+      "elo": 1489.886599617208,
+      "games": 1,
+      "last_date": "2024-03-16",
+      "margins": [
+        -21.0
+      ],
+      "points_against": 31,
+      "points_for": 10,
+      "recent_against": [
+        31.0
+      ],
+      "recent_for": [
+        10.0
+      ],
+      "wins": 0
+    },
+    "Utah": {
+      "elo": 1410.9903919766311,
+      "games": 16,
+      "last_date": "2026-10-24",
+      "margins": [
+        -73.0,
+        -60.0,
+        -20.0,
+        -14.0,
+        -51.0
+      ],
+      "points_against": 935,
+      "points_for": 126,
+      "recent_against": [
+        76.0,
+        74.0,
+        37.0,
+        31.0,
+        61.0
+      ],
+      "recent_for": [
+        3.0,
+        14.0,
+        17.0,
+        17.0,
+        10.0
+      ],
+      "wins": 0
+    },
+    "Utah State": {
+      "elo": 1472.0685394383677,
+      "games": 10,
+      "last_date": "2026-04-25",
+      "margins": [
+        -36.0,
+        17.0,
+        -2.0,
+        5.0,
+        -15.0
+      ],
+      "points_against": 456,
+      "points_for": 109,
+      "recent_against": [
+        57.0,
+        7.0,
+        21.0,
+        12.0,
+        25.0
+      ],
+      "recent_for": [
+        21.0,
+        24.0,
+        19.0,
+        17.0,
+        10.0
+      ],
+      "wins": 2
+    },
+    "Utah Valley": {
+      "elo": 1437.826312396967,
+      "games": 9,
+      "last_date": "2026-10-31",
+      "margins": [
+        -51.0,
+        -115.0,
+        -128.0,
+        -115.0,
+        -50.0
+      ],
+      "points_against": 753,
+      "points_for": 46,
+      "recent_against": [
+        56.0,
+        115.0,
+        128.0,
+        115.0,
+        64.0
+      ],
+      "recent_for": [
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        14.0
+      ],
+      "wins": 0
+    },
+    "VMI": {
+      "elo": 1491.2768446257667,
+      "games": 1,
+      "last_date": "2022-02-19",
+      "margins": [
+        -26.0
+      ],
+      "points_against": 31,
+      "points_for": 5,
+      "recent_against": [
+        31.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Vanderbilt": {
+      "elo": 1494.2077105831838,
+      "games": 1,
+      "last_date": "2025-03-01",
+      "margins": [
+        -24.0
+      ],
+      "points_against": 38,
+      "points_for": 14,
+      "recent_against": [
+        38.0
+      ],
+      "recent_for": [
+        14.0
+      ],
+      "wins": 0
+    },
+    "Virginia": {
+      "elo": 1486.1081649304897,
+      "games": 2,
+      "last_date": "2025-02-15",
+      "margins": [
+        -59.0,
+        -36.0
+      ],
+      "points_against": 100,
+      "points_for": 5,
+      "recent_against": [
+        59.0,
+        41.0
+      ],
+      "recent_for": [
+        0.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Virginia Tech": {
+      "elo": 1474.4562311640714,
+      "games": 28,
+      "last_date": "2026-09-11",
+      "margins": [
+        -2.0,
+        17.0,
+        -24.0,
+        5.0,
+        -45.0
+      ],
+      "points_against": 884,
+      "points_for": 336,
+      "recent_against": [
+        21.0,
+        5.0,
+        24.0,
+        7.0,
+        45.0
+      ],
+      "recent_for": [
+        19.0,
+        22.0,
+        0.0,
+        12.0,
+        0.0
+      ],
+      "wins": 8
+    },
+    "Wake Forest": {
+      "elo": 1492.3621474573222,
+      "games": 1,
+      "last_date": "2023-02-25",
+      "margins": [
+        -45.0
+      ],
+      "points_against": 45,
+      "points_for": 0,
+      "recent_against": [
+        45.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "Walsh": {
+      "elo": 1736.7530664073909,
+      "games": 151,
+      "last_date": "2026-11-07",
+      "margins": [
+        3.0,
+        -6.0,
+        35.0,
+        3.0,
+        -19.0
+      ],
+      "points_against": 2336,
+      "points_for": 3516,
+      "recent_against": [
+        13.0,
+        32.0,
+        17.0,
+        21.0,
+        29.0
+      ],
+      "recent_for": [
+        16.0,
+        26.0,
+        52.0,
+        24.0,
+        10.0
+      ],
+      "wins": 104
+    },
+    "WashU": {
+      "elo": 1492.6640501275217,
+      "games": 1,
+      "last_date": "2023-04-01",
+      "margins": [
+        -7.0
+      ],
+      "points_against": 12,
+      "points_for": 5,
+      "recent_against": [
+        12.0
+      ],
+      "recent_for": [
+        5.0
+      ],
+      "wins": 0
+    },
+    "Washington": {
+      "elo": 1415.9685057944705,
+      "games": 11,
+      "last_date": "2026-02-28",
+      "margins": [
+        -120.0,
+        -29.0,
+        -24.0,
+        -46.0,
+        -64.0
+      ],
+      "points_against": 661,
+      "points_for": 82,
+      "recent_against": [
+        120.0,
+        36.0,
+        31.0,
+        46.0,
+        64.0
+      ],
+      "recent_for": [
+        0.0,
+        7.0,
+        7.0,
+        0.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Wayne State": {
+      "elo": 1471.8812290247324,
+      "games": 6,
+      "last_date": "2026-10-31",
+      "margins": [
+        7.0,
+        -21.0,
+        -14.0,
+        -36.0,
+        -19.0
+      ],
+      "points_against": 161,
+      "points_for": 62,
+      "recent_against": [
+        13.0,
+        24.0,
+        36.0,
+        36.0,
+        31.0
+      ],
+      "recent_for": [
+        20.0,
+        3.0,
+        22.0,
+        0.0,
+        12.0
+      ],
+      "wins": 1
+    },
+    "Weber State": {
+      "elo": 1494.3748107731767,
+      "games": 1,
+      "last_date": "2025-09-26",
+      "margins": [
+        -76.0
+      ],
+      "points_against": 76,
+      "points_for": 0,
+      "recent_against": [
+        76.0
+      ],
+      "recent_for": [
+        0.0
+      ],
+      "wins": 0
+    },
+    "West Chester": {
+      "elo": 1500.450635562423,
+      "games": 5,
+      "last_date": "2026-04-25",
+      "margins": [
+        -5.0,
+        0.0,
+        -38.0,
+        -28.0,
+        10.0
+      ],
+      "points_against": 134,
+      "points_for": 73,
+      "recent_against": [
+        19.0,
+        28.0,
+        45.0,
+        28.0,
+        14.0
+      ],
+      "recent_for": [
+        14.0,
+        28.0,
+        7.0,
+        0.0,
+        24.0
+      ],
+      "wins": 1
+    },
+    "Western Carolina": {
+      "elo": 1473.1446310691194,
+      "games": 3,
+      "last_date": "2025-02-22",
+      "margins": [
+        -67.0,
+        -20.0,
+        -72.0
+      ],
+      "points_against": 171,
+      "points_for": 12,
+      "recent_against": [
+        72.0,
+        27.0,
+        72.0
+      ],
+      "recent_for": [
+        5.0,
+        7.0,
+        0.0
+      ],
+      "wins": 0
+    },
+    "Western Kentucky": {
+      "elo": 1485.8017902438664,
+      "games": 2,
+      "last_date": "2024-03-02",
+      "margins": [
+        -31.0,
+        -19.0
+      ],
+      "points_against": 62,
+      "points_for": 12,
+      "recent_against": [
+        31.0,
+        31.0
+      ],
+      "recent_for": [
+        0.0,
+        12.0
+      ],
+      "wins": 0
+    },
+    "Western Michigan": {
+      "elo": 1461.8644900872002,
+      "games": 13,
+      "last_date": "2026-10-10",
+      "margins": [
+        -12.0,
+        -24.0,
+        -44.0,
+        -17.0,
+        -5.0
+      ],
+      "points_against": 391,
+      "points_for": 246,
+      "recent_against": [
+        27.0,
+        34.0,
+        61.0,
+        24.0,
+        27.0
+      ],
+      "recent_for": [
+        15.0,
+        10.0,
+        17.0,
+        7.0,
+        22.0
+      ],
+      "wins": 2
+    },
+    "Western Washington": {
+      "elo": 1627.1322144199069,
+      "games": 79,
+      "last_date": "2026-10-17",
+      "margins": [
+        41.0,
+        17.0,
+        -23.0,
+        19.0,
+        -45.0
+      ],
+      "points_against": 1300,
+      "points_for": 2347,
+      "recent_against": [
+        0.0,
+        14.0,
+        28.0,
+        5.0,
+        52.0
+      ],
+      "recent_for": [
+        41.0,
+        31.0,
+        5.0,
+        24.0,
+        7.0
+      ],
+      "wins": 53
+    },
+    "Wheeling": {
+      "elo": 1628.5493203312735,
+      "games": 46,
+      "last_date": "2026-10-23",
+      "margins": [
+        2.0,
+        -6.0,
+        -3.0,
+        -22.0,
+        -24.0
+      ],
+      "points_against": 895,
+      "points_for": 994,
+      "recent_against": [
+        12.0,
+        26.0,
+        16.0,
+        29.0,
+        38.0
+      ],
+      "recent_for": [
+        14.0,
+        20.0,
+        13.0,
+        7.0,
+        14.0
+      ],
+      "wins": 23
+    },
+    "Wingate": {
+      "elo": 1467.0796184677247,
+      "games": 6,
+      "last_date": "2026-09-26",
+      "margins": [
+        -61.0,
+        -7.0,
+        -7.0,
+        -23.0,
+        -19.0
+      ],
+      "points_against": 201,
+      "points_for": 58,
+      "recent_against": [
+        61.0,
+        14.0,
+        17.0,
+        33.0,
+        45.0
+      ],
+      "recent_for": [
+        0.0,
+        7.0,
+        10.0,
+        10.0,
+        26.0
+      ],
+      "wins": 0
+    },
+    "Wisconsin": {
+      "elo": 1519.3754305688967,
+      "games": 3,
+      "last_date": "2026-09-18",
+      "margins": [
+        11.0,
+        26.0,
+        -38.0
+      ],
+      "points_against": 82,
+      "points_for": 81,
+      "recent_against": [
+        23.0,
+        14.0,
+        45.0
+      ],
+      "recent_for": [
+        34.0,
+        40.0,
+        7.0
+      ],
+      "wins": 2
+    },
+    "Wyoming": {
+      "elo": 1476.1414177140252,
+      "games": 4,
+      "last_date": "2026-05-10",
+      "margins": [
+        -66.0,
+        -15.0,
+        -5.0,
+        -19.0
+      ],
+      "points_against": 160,
+      "points_for": 55,
+      "recent_against": [
+        76.0,
+        36.0,
+        24.0,
+        24.0
+      ],
+      "recent_for": [
+        10.0,
+        21.0,
+        19.0,
+        5.0
+      ],
+      "wins": 0
+    },
+    "Yale": {
+      "elo": 1473.2142262678299,
+      "games": 4,
+      "last_date": "2024-04-20",
+      "margins": [
+        -73.0,
+        -32.0,
+        -17.0,
+        -26.0
+      ],
+      "points_against": 158,
+      "points_for": 10,
+      "recent_against": [
+        76.0,
+        32.0,
+        24.0,
+        26.0
+      ],
+      "recent_for": [
+        3.0,
+        0.0,
+        7.0,
+        0.0
+      ],
+      "wins": 0
+    }
+  },
+  "trained_matches": 2147
+}
