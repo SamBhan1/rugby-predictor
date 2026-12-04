@@ -14,7 +14,7 @@ The project also includes a free RugbyHawk importer for college Division 1 data.
 
 ## Run it
 
-From `C:\Users\sara\AiLiability`:
+From the repository root:
 
 ```cmd
 python -m pip install -r requirements-rugby.txt
